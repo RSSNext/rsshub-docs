@@ -114095,6 +114095,47 @@
       }
     }
   },
+  "liquidai": {
+    "name": "Liquid AI",
+    "url": "liquid.ai",
+    "categories": [
+      "programming"
+    ],
+    "heat": 0,
+    "routes": {
+      "/liquidai/blog": {
+        "path": "/blog",
+        "name": "Blog",
+        "url": "www.liquid.ai/news",
+        "maintainers": [
+          "ljh12138164"
+        ],
+        "example": "/liquidai/blog",
+        "description": "Full articles on model launches, engineering, and research.",
+        "categories": [
+          "programming"
+        ],
+        "radar": [
+          {
+            "source": [
+              "www.liquid.ai/blog",
+              "www.liquid.ai/news",
+              "www.liquid.ai/engineering"
+            ],
+            "target": "/blog"
+          }
+        ],
+        "location": "blog.ts",
+        "addedAt": "2026-11-29T05:11:00.000Z",
+        "heat": 0,
+        "topFeeds": [],
+        "zh": {
+          "name": "博客",
+          "description": "模型发布、工程实践与研究博客全文。"
+        }
+      }
+    }
+  },
   "liquipedia": {
     "name": "Liquipedia",
     "url": "liquipedia.net",
