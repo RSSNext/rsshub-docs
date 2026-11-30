@@ -17327,6 +17327,87 @@
       }
     }
   },
+  "stackoverflow": {
+    "name": "Stack Overflow Blog",
+    "url": "stackoverflow.blog",
+    "description": "Essays, opinions, podcasts and the weekly newsletter from Stack Overflow.",
+    "categories": [
+      "programming"
+    ],
+    "heat": 0,
+    "routes": {
+      "/stackoverflow/": {
+        "path": "/",
+        "name": "Blog",
+        "url": "stackoverflow.blog",
+        "maintainers": [
+          "Rjnishant530"
+        ],
+        "example": "/stackoverflow",
+        "description": "Full-text version of the official blog feed (<https://stackoverflow.blog/feed>), which only carries summaries. Includes the same posts, with podcast and video embeds. Fetches 20 posts by default; use the `limit` parameter for more.",
+        "categories": [
+          "programming"
+        ],
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "stackoverflow.blog/",
+              "stackoverflow.blog/feed"
+            ],
+            "target": "/"
+          }
+        ],
+        "view": 0,
+        "location": "index.tsx",
+        "addedAt": "2026-11-30T05:32:52.000Z",
+        "heat": 0,
+        "topFeeds": []
+      },
+      "/stackoverflow/newsletter": {
+        "path": "/newsletter",
+        "name": "The Overflow Newsletter",
+        "url": "stackoverflow.blog/newsletter/",
+        "maintainers": [
+          "Rjnishant530"
+        ],
+        "example": "/stackoverflow/newsletter",
+        "description": "Full issues of The Overflow, the weekly Stack Overflow newsletter: the editorial intro, stories from the blog, interesting questions and links from around the web.",
+        "categories": [
+          "programming"
+        ],
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "stackoverflow.blog/newsletter/",
+              "stackoverflow.blog/newsletter/:slug"
+            ],
+            "target": "/newsletter"
+          }
+        ],
+        "view": 0,
+        "location": "newsletter.tsx",
+        "addedAt": "2026-11-30T05:32:52.000Z",
+        "heat": 0,
+        "topFeeds": []
+      }
+    }
+  },
   "tqyb": {
     "name": "广东天气",
     "url": "www.tqyb.com.cn",
