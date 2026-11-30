@@ -94333,6 +94333,79 @@
       }
     }
   },
+  "hckrnews": {
+    "name": "hckr news",
+    "url": "hckrnews.com",
+    "description": "An unofficial, alternative Hacker News interface that lists stories by the day they appeared, with top 10, top 20 and top 50% views.",
+    "categories": [
+      "programming"
+    ],
+    "heat": 0,
+    "routes": {
+      "/hckrnews/:filter?": {
+        "path": "/:filter?",
+        "name": "Top Stories",
+        "url": "hckrnews.com/",
+        "maintainers": [
+          "Rjnishant530"
+        ],
+        "example": "/hckrnews/20",
+        "parameters": {
+          "filter": {
+            "description": "One of the site’s own views, default to `20`",
+            "default": "20",
+            "options": [
+              {
+                "value": "10",
+                "label": "top 10"
+              },
+              {
+                "value": "20",
+                "label": "top 20"
+              },
+              {
+                "value": "half",
+                "label": "top 50%"
+              },
+              {
+                "value": "homepage",
+                "label": "homepage"
+              },
+              {
+                "value": "all",
+                "label": "all"
+              }
+            ]
+          }
+        },
+        "description": "Hacker News stories from today and the latest complete day (UTC), as shown on hckrnews.com with the selected view applied.\n\n- `10` / `20`: the day's 10 or 20 highest-scoring stories. The site scales this down for a partial day, so today's list grows through the day\n- `half`: the top 50% of the day's stories by points\n- `homepage`: stories that reached the Hacker News front page\n- `all`: every story of the day\n\nEach item links to the story and carries its points, comment count and Hacker News discussion link. Ask HN and other text posts include the post body.",
+        "categories": [
+          "programming"
+        ],
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "hckrnews.com/"
+            ],
+            "target": "/"
+          }
+        ],
+        "view": 0,
+        "location": "index.ts",
+        "addedAt": "2026-11-30T05:13:38.000Z",
+        "heat": 0,
+        "topFeeds": []
+      }
+    }
+  },
   "hebeimuseum": {
     "name": "Hebei Museum",
     "url": "www.hebeimuseum.org.cn",
