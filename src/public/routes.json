@@ -84068,6 +84068,40 @@
     ],
     "heat": 0,
     "routes": {
+      "/fanxinzhui/episodelist/:id": {
+        "path": "/episodelist/:id",
+        "name": "剧集更新列表",
+        "maintainers": [
+          "dq19871123"
+        ],
+        "example": "/fanxinzhui/episodelist/2698",
+        "parameters": {
+          "id": "剧集 ID，可在剧集详情页 URL 中获取（例如 https://www.fanxinzhui.com/rr/2698 中的 2698）"
+        },
+        "categories": [
+          "multimedia"
+        ],
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": true,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "www.fanxinzhui.com/rr/:id"
+            ],
+            "target": "/episodelist/:id"
+          }
+        ],
+        "location": "episodelist.tsx",
+        "addedAt": "2026-12-01T06:45:32.000Z",
+        "heat": 0,
+        "topFeeds": []
+      },
       "/fanxinzhui/": {
         "path": "/",
         "name": "最近更新",
