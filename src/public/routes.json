@@ -234514,56 +234514,6 @@
     ],
     "heat": 26861,
     "routes": {
-      "/zhihu/hot/:category?": {
-        "path": "/hot/:category?",
-        "name": "热榜",
-        "maintainers": [
-          "nczitzk",
-          "pseudoyu",
-          "DIYgod"
-        ],
-        "example": "/zhihu/hot",
-        "categories": [
-          "social-media",
-          "popular"
-        ],
-        "features": {
-          "requireConfig": [
-            {
-              "name": "ZHIHU_COOKIES",
-              "description": "",
-              "optional": true
-            }
-          ],
-          "requirePuppeteer": false,
-          "antiCrawler": true,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "view": 0,
-        "location": "hot.ts",
-        "addedAt": "2021-01-11T04:30:19.000Z",
-        "heat": 15742,
-        "topFeeds": [
-          {
-            "type": "feed",
-            "id": "41358761177015296",
-            "url": "rsshub://zhihu/hot",
-            "title": "知乎热榜",
-            "description": "知乎热榜 - Powered by RSSHub",
-            "siteUrl": "https://www.zhihu.com/hot",
-            "image": null,
-            "errorMessage": null,
-            "errorAt": null,
-            "ownerUserId": null
-          }
-        ],
-        "test": {
-          "code": 1,
-          "message": "AssertionError: expected 341263697213 to be less than 311040000000\n    at checkDate (/home/runner/work/RSSHub/RSSHub/lib/app.test.ts:95:21)\n    at checkRSS (/home/runner/work/RSSHub/RSSHub/lib/app.test.ts:120:13)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at /home/runner/work/RSSHub/RSSHub/lib/app.test.ts:139:17\n    at async file:///home/runner/work/RSSHub/RSSHub/node_modules/.pnpm/vitest@5.1.1_@opentelemetry+api@1.10.0_@types+node@26.6.6_@vitest+coverage-v8@5.1.1_jsd_e61169ed8f336e916c9913831c3c5bb1/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:2864:20"
-        }
-      },
       "/zhihu/bookstore/newest": {
         "path": "/bookstore/newest",
         "name": "书店 - 新书",
@@ -235378,6 +235328,57 @@
         "test": {
           "code": 1,
           "message": "AssertionError: expected 503 to be 200 // Object.is equality\n    at /home/runner/work/RSSHub/RSSHub/lib/app.test.ts:138:41\n    at async file:///home/runner/work/RSSHub/RSSHub/node_modules/.pnpm/vitest@5.1.1_@opentelemetry+api@1.10.0_@types+node@26.6.6_@vitest+coverage-v8@5.1.1_jsd_e61169ed8f336e916c9913831c3c5bb1/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:2864:20"
+        }
+      },
+      "/zhihu/hot/:category?": {
+        "path": "/hot/:category?",
+        "name": "热榜",
+        "maintainers": [
+          "nczitzk",
+          "pseudoyu",
+          "DIYgod"
+        ],
+        "example": "/zhihu/hot",
+        "description": "`ZHIHU_COOKIES` 同时包含 `d_c0` 和 `__zse_ck` 时，通过签名请求获取每题前 3 条默认排序的回答，不要求 `z_c0`，无需浏览器。未配置完整 Cookie 或回答请求失败时保留问题摘要。",
+        "categories": [
+          "social-media",
+          "popular"
+        ],
+        "features": {
+          "requireConfig": [
+            {
+              "name": "ZHIHU_COOKIES",
+              "description": "A complete `d_c0` and `__zse_ck` cookie pair enables signed requests for the top 3 answers. Otherwise only question excerpts are returned.",
+              "optional": true
+            }
+          ],
+          "requirePuppeteer": false,
+          "antiCrawler": true,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "view": 0,
+        "location": "hot.ts",
+        "addedAt": "2021-01-11T04:30:19.000Z",
+        "heat": 15742,
+        "topFeeds": [
+          {
+            "type": "feed",
+            "id": "41358761177015296",
+            "url": "rsshub://zhihu/hot",
+            "title": "知乎热榜",
+            "description": "知乎热榜 - Powered by RSSHub",
+            "siteUrl": "https://www.zhihu.com/hot",
+            "image": null,
+            "errorMessage": null,
+            "errorAt": null,
+            "ownerUserId": null
+          }
+        ],
+        "test": {
+          "code": 1,
+          "message": "AssertionError: expected 341263697213 to be less than 311040000000\n    at checkDate (/home/runner/work/RSSHub/RSSHub/lib/app.test.ts:95:21)\n    at checkRSS (/home/runner/work/RSSHub/RSSHub/lib/app.test.ts:120:13)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at /home/runner/work/RSSHub/RSSHub/lib/app.test.ts:139:17\n    at async file:///home/runner/work/RSSHub/RSSHub/node_modules/.pnpm/vitest@5.1.1_@opentelemetry+api@1.10.0_@types+node@26.6.6_@vitest+coverage-v8@5.1.1_jsd_e61169ed8f336e916c9913831c3c5bb1/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:2864:20"
         }
       },
       "/zhihu/posts/:usertype/:id": {
