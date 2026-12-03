@@ -172245,6 +172245,46 @@
       }
     }
   },
+  "videogameschronicle": {
+    "name": "VGC (Video Games Chronicle)",
+    "url": "videogameschronicle.com",
+    "categories": [
+      "game"
+    ],
+    "heat": 0,
+    "routes": {
+      "/videogameschronicle/latest": {
+        "path": "/latest",
+        "name": "Latest articles",
+        "url": "www.videogameschronicle.com",
+        "maintainers": [
+          "ljh12138164"
+        ],
+        "example": "/videogameschronicle/latest",
+        "description": "Full articles from the official feed, including news, guides, reviews, and features.",
+        "categories": [
+          "game"
+        ],
+        "radar": [
+          {
+            "source": [
+              "www.videogameschronicle.com/",
+              "www.videogameschronicle.com/feed/"
+            ],
+            "target": "/latest"
+          }
+        ],
+        "location": "latest.ts",
+        "addedAt": "2026-12-03T06:28:33.000Z",
+        "heat": 0,
+        "topFeeds": [],
+        "zh": {
+          "name": "最新文章",
+          "description": "补全官方订阅中的游戏新闻、攻略、评测和专题正文。"
+        }
+      }
+    }
+  },
   "vimeo": {
     "name": "Vimeo",
     "url": "vimeo.com",
