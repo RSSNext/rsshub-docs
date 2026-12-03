@@ -134178,6 +134178,41 @@
       }
     }
   },
+  "openclaw": {
+    "name": "OpenClaw",
+    "url": "docs.openclaw.ai",
+    "categories": [
+      "program-update"
+    ],
+    "heat": 0,
+    "routes": {
+      "/openclaw/releases": {
+        "path": "/releases",
+        "name": "Release Notes",
+        "url": "docs.openclaw.ai/releases",
+        "maintainers": [
+          "xbot"
+        ],
+        "example": "/openclaw/releases",
+        "description": "Each entry includes the summary from the official release notes index and a link to the full notes.",
+        "categories": [
+          "program-update"
+        ],
+        "radar": [
+          {
+            "source": [
+              "docs.openclaw.ai/releases"
+            ],
+            "target": "/releases"
+          }
+        ],
+        "location": "releases.ts",
+        "addedAt": "2026-12-03T15:38:00.000Z",
+        "heat": 0,
+        "topFeeds": []
+      }
+    }
+  },
   "openrice": {
     "name": "Openrice開飯喇",
     "url": "www.openrice.com",
