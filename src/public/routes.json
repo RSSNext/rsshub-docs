@@ -56821,177 +56821,6 @@
       }
     }
   },
-  "bjx": {
-    "name": "北极星电力网",
-    "url": "www.bjx.com.cn",
-    "categories": [
-      "traditional-media"
-    ],
-    "heat": 36,
-    "routes": {
-      "/bjx/fd/:type": {
-        "path": "/fd/:type",
-        "name": "风电",
-        "maintainers": [
-          "hualiong"
-        ],
-        "example": "/bjx/fd/yw",
-        "parameters": {
-          "type": "文章分类，详见下表"
-        },
-        "description": "`:type` 类型可选如下\n\n| 要闻 | 政策 | 数据 | 市场 | 企业 | 招标 | 技术 | 报道 |\n| ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |\n| yw   | zc   | sj   | sc   | mq   | zb   | js   | bd   |",
-        "categories": [
-          "traditional-media"
-        ],
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": true,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "location": "fd.ts",
-        "addedAt": "2024-06-19T16:26:57.000Z",
-        "heat": 10,
-        "topFeeds": [
-          {
-            "type": "feed",
-            "id": "150031434100937728",
-            "url": "rsshub://bjx/fd/zc",
-            "title": "北极星风力发电网政策",
-            "description": "北极星风力发电网政策 - Powered by RSSHub",
-            "siteUrl": "https://fd.bjx.com.cn/zc/",
-            "image": null,
-            "errorMessage": "Failed to fetch\n",
-            "errorAt": "2025-10-11T06:37:27.894Z",
-            "ownerUserId": null
-          },
-          {
-            "type": "feed",
-            "id": "74275326708265984",
-            "url": "rsshub://bjx/fd/yw",
-            "title": "要闻-北极星风力发电网",
-            "description": "要闻-北极星风力发电网 - Powered by RSSHub",
-            "siteUrl": "https://fd.bjx.com.cn/yw/",
-            "image": null,
-            "errorMessage": null,
-            "errorAt": null,
-            "ownerUserId": null
-          }
-        ],
-        "test": {
-          "code": 0
-        }
-      },
-      "/bjx/huanbao": {
-        "path": "/huanbao",
-        "name": "环保要闻",
-        "url": "huanbao.bjx.com.cn/yw",
-        "maintainers": [
-          "zsimple"
-        ],
-        "example": "/bjx/huanbao",
-        "parameters": {},
-        "categories": [
-          "traditional-media"
-        ],
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": true,
-          "antiCrawler": true,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "source": [
-              "huanbao.bjx.com.cn/yw",
-              "huanbao.bjx.com.cn/"
-            ]
-          }
-        ],
-        "location": "huanbao.ts",
-        "addedAt": "2019-06-11T10:02:18.000Z",
-        "heat": 14,
-        "topFeeds": [
-          {
-            "type": "feed",
-            "id": "64312560808977408",
-            "url": "rsshub://bjx/huanbao",
-            "title": "北极星环保 - 环保行业垂直门户网站",
-            "description": "北极星环保 - 环保行业垂直门户网站 - Powered by RSSHub",
-            "siteUrl": "https://huanbao.bjx.com.cn/yw/",
-            "image": null,
-            "errorMessage": "503 \n",
-            "errorAt": "2026-03-22T09:12:24.850Z",
-            "ownerUserId": null
-          }
-        ],
-        "test": {
-          "code": 1,
-          "message": "AssertionError: expected 503 to be 200 // Object.is equality\n    at /home/runner/work/RSSHub/RSSHub/lib/app.test.ts:138:41\n    at async file:///home/runner/work/RSSHub/RSSHub/node_modules/.pnpm/vitest@5.1.1_@opentelemetry+api@1.10.0_@types+node@26.6.6_@vitest+coverage-v8@5.1.1_jsd_e61169ed8f336e916c9913831c3c5bb1/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:2864:20"
-        }
-      },
-      "/bjx/gf/:type": {
-        "path": "/gf/:type",
-        "name": "光伏",
-        "maintainers": [
-          "Sxuet"
-        ],
-        "example": "/bjx/gf/sc",
-        "parameters": {
-          "type": "分类，北极星光伏最后的`type`字段"
-        },
-        "description": "`:type` 类型可选如下\n\n| 要闻 | 政策 | 市场行情 | 企业动态 | 独家观点 | 项目工程 | 招标采购 | 财经 | 国际行情 | 价格趋势 | 技术跟踪 |\n| ---- | ---- | -------- | -------- | -------- | -------- | -------- | ---- | -------- | -------- | -------- |\n| yw   | zc   | sc       | mq       | dj       | xm       | zb       | cj   | gj       | sj       | js       |",
-        "categories": [
-          "traditional-media"
-        ],
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": true,
-          "antiCrawler": true,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "location": "types.ts",
-        "addedAt": "2024-02-29T17:24:49.000Z",
-        "heat": 12,
-        "topFeeds": [
-          {
-            "type": "feed",
-            "id": "62791268472274944",
-            "url": "rsshub://bjx/gf/yw",
-            "title": "北极星太阳能光大网要闻",
-            "description": "北极星太阳能光大网要闻 - Powered by RSSHub",
-            "siteUrl": "https://guangfu.bjx.com.cn/yw/",
-            "image": null,
-            "errorMessage": "object.i: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator('.cc-list-content li') to be visible\n\n",
-            "errorAt": "2026-03-24T09:51:13.872Z",
-            "ownerUserId": null
-          },
-          {
-            "type": "feed",
-            "id": "62791006416355328",
-            "url": "rsshub://bjx/gf/sc",
-            "title": "北极星太阳能光大网市场",
-            "description": "北极星太阳能光大网市场 - Powered by RSSHub",
-            "siteUrl": "https://guangfu.bjx.com.cn/sc/",
-            "image": null,
-            "errorMessage": "this route is empty, please check the original site or <a href=\"https://github.com/DIYgod/RSSHub/issues/new/choose\">create an issue</a>\n",
-            "errorAt": "2026-03-24T07:22:37.547Z",
-            "ownerUserId": null
-          }
-        ],
-        "test": {
-          "code": 1,
-          "message": "AssertionError: expected 503 to be 200 // Object.is equality\n    at /home/runner/work/RSSHub/RSSHub/lib/app.test.ts:138:41\n    at async file:///home/runner/work/RSSHub/RSSHub/node_modules/.pnpm/vitest@5.1.1_@opentelemetry+api@1.10.0_@types+node@26.6.6_@vitest+coverage-v8@5.1.1_jsd_e61169ed8f336e916c9913831c3c5bb1/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:2864:20"
-        }
-      }
-    }
-  },
   "blizzard": {
     "name": "Blizzard",
     "url": "news.blizzard.com",
@@ -192983,6 +192812,177 @@
         "test": {
           "code": 1,
           "message": "TestTimeoutError: Test timed out in 60000ms.\nIf this is a long-running test, pass a timeout value as the last argument or configure it globally with \"testTimeout\".\n    at task (file:///home/runner/work/RSSHub/RSSHub/node_modules/.pnpm/vitest@5.1.1_@opentelemetry+api@1.10.0_@types+node@26.6.6_@vitest+coverage-v8@5.1.1_jsd_e61169ed8f336e916c9913831c3c5bb1/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:2763:43)\n    at Object.<anonymous> (file:///home/runner/work/RSSHub/RSSHub/node_modules/.pnpm/vitest@5.1.1_@opentelemetry+api@1.10.0_@types+node@26.6.6_@vitest+coverage-v8@5.1.1_jsd_e61169ed8f336e916c9913831c3c5bb1/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:2780:16)\n    at Object.<anonymous> (file:///home/runner/work/RSSHub/RSSHub/node_modules/.pnpm/vitest@5.1.1_@opentelemetry+api@1.10.0_@types+node@26.6.6_@vitest+coverage-v8@5.1.1_jsd_e61169ed8f336e916c9913831c3c5bb1/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:2549:28)\n    at chain (file:///home/runner/work/RSSHub/RSSHub/node_modules/.pnpm/vitest@5.1.1_@opentelemetry+api@1.10.0_@types+node@26.6.6_@vitest+coverage-v8@5.1.1_jsd_e61169ed8f336e916c9913831c3c5bb1/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:1933:14)\n    at /home/runner/work/RSSHub/RSSHub/lib/app.test.ts:131:12\n    at file:///home/runner/work/RSSHub/RSSHub/node_modules/.pnpm/vitest@5.1.1_@opentelemetry+api@1.10.0_@types+node@26.6.6_@vitest+coverage-v8@5.1.1_jsd_e61169ed8f336e916c9913831c3c5bb1/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:2844:52\n    at runWithSuite (file:///home/runner/work/RSSHub/RSSHub/node_modules/.pnpm/vitest@5.1.1_@opentelemetry+api@1.10.0_@types+node@26.6.6_@vitest+coverage-v8@5.1.1_jsd_e61169ed8f336e916c9913831c3c5bb1/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:3330:8)\n    at Object.collect (file:///home/runner/work/RSSHub/RSSHub/node_modules/.pnpm/vitest@5.1.1_@opentelemetry+api@1.10.0_@types+node@26.6.6_@vitest+coverage-v8@5.1.1_jsd_e61169ed8f336e916c9913831c3c5bb1/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:2844:22)\n    at Object.collect (file:///home/runner/work/RSSHub/RSSHub/node_modules/.pnpm/vitest@5.1.1_@opentelemetry+api@1.10.0_@types+node@26.6.6_@vitest+coverage-v8@5.1.1_jsd_e61169ed8f336e916c9913831c3c5bb1/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:2849:51)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)"
+        }
+      }
+    }
+  },
+  "bjx": {
+    "name": "北极星电力网",
+    "url": "www.bjx.com.cn",
+    "categories": [
+      "traditional-media"
+    ],
+    "heat": 36,
+    "routes": {
+      "/bjx/fd/:type": {
+        "path": "/fd/:type",
+        "name": "风电",
+        "maintainers": [
+          "hualiong"
+        ],
+        "example": "/bjx/fd/yw",
+        "parameters": {
+          "type": "文章分类，详见下表"
+        },
+        "description": "`:type` 类型可选如下\n\n| 要闻 | 政策 | 数据 | 市场 | 企业 | 招标 | 技术 | 报道 |\n| ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |\n| yw   | zc   | sj   | sc   | mq   | zb   | js   | bd   |",
+        "categories": [
+          "traditional-media"
+        ],
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": true,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "location": "fd.ts",
+        "addedAt": "2024-06-19T16:26:57.000Z",
+        "heat": 10,
+        "topFeeds": [
+          {
+            "type": "feed",
+            "id": "150031434100937728",
+            "url": "rsshub://bjx/fd/zc",
+            "title": "北极星风力发电网政策",
+            "description": "北极星风力发电网政策 - Powered by RSSHub",
+            "siteUrl": "https://fd.bjx.com.cn/zc/",
+            "image": null,
+            "errorMessage": "Failed to fetch\n",
+            "errorAt": "2025-10-11T06:37:27.894Z",
+            "ownerUserId": null
+          },
+          {
+            "type": "feed",
+            "id": "74275326708265984",
+            "url": "rsshub://bjx/fd/yw",
+            "title": "要闻-北极星风力发电网",
+            "description": "要闻-北极星风力发电网 - Powered by RSSHub",
+            "siteUrl": "https://fd.bjx.com.cn/yw/",
+            "image": null,
+            "errorMessage": null,
+            "errorAt": null,
+            "ownerUserId": null
+          }
+        ],
+        "test": {
+          "code": 0
+        }
+      },
+      "/bjx/huanbao": {
+        "path": "/huanbao",
+        "name": "环保要闻",
+        "url": "huanbao.bjx.com.cn/yw",
+        "maintainers": [
+          "zsimple"
+        ],
+        "example": "/bjx/huanbao",
+        "parameters": {},
+        "categories": [
+          "traditional-media"
+        ],
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": true,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "huanbao.bjx.com.cn/yw",
+              "huanbao.bjx.com.cn/"
+            ]
+          }
+        ],
+        "location": "huanbao.ts",
+        "addedAt": "2019-06-11T10:02:18.000Z",
+        "heat": 14,
+        "topFeeds": [
+          {
+            "type": "feed",
+            "id": "64312560808977408",
+            "url": "rsshub://bjx/huanbao",
+            "title": "北极星环保 - 环保行业垂直门户网站",
+            "description": "北极星环保 - 环保行业垂直门户网站 - Powered by RSSHub",
+            "siteUrl": "https://huanbao.bjx.com.cn/yw/",
+            "image": null,
+            "errorMessage": "503 \n",
+            "errorAt": "2026-03-22T09:12:24.850Z",
+            "ownerUserId": null
+          }
+        ],
+        "test": {
+          "code": 1,
+          "message": "AssertionError: expected 503 to be 200 // Object.is equality\n    at /home/runner/work/RSSHub/RSSHub/lib/app.test.ts:138:41\n    at async file:///home/runner/work/RSSHub/RSSHub/node_modules/.pnpm/vitest@5.1.1_@opentelemetry+api@1.10.0_@types+node@26.6.6_@vitest+coverage-v8@5.1.1_jsd_e61169ed8f336e916c9913831c3c5bb1/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:2864:20"
+        }
+      },
+      "/bjx/gf/:type": {
+        "path": "/gf/:type",
+        "name": "光伏",
+        "maintainers": [
+          "Sxuet"
+        ],
+        "example": "/bjx/gf/sc",
+        "parameters": {
+          "type": "分类，北极星光伏最后的`type`字段"
+        },
+        "description": "`:type` 类型可选如下\n\n| 要闻 | 政策 | 市场行情 | 企业动态 | 独家观点 | 项目工程 | 招标采购 | 财经 | 国际行情 | 价格趋势 | 技术跟踪 |\n| ---- | ---- | -------- | -------- | -------- | -------- | -------- | ---- | -------- | -------- | -------- |\n| yw   | zc   | sc       | mq       | dj       | xm       | zb       | cj   | gj       | sj       | js       |",
+        "categories": [
+          "traditional-media"
+        ],
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": true,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "location": "types.ts",
+        "addedAt": "2024-02-29T17:24:49.000Z",
+        "heat": 12,
+        "topFeeds": [
+          {
+            "type": "feed",
+            "id": "62791268472274944",
+            "url": "rsshub://bjx/gf/yw",
+            "title": "北极星太阳能光大网要闻",
+            "description": "北极星太阳能光大网要闻 - Powered by RSSHub",
+            "siteUrl": "https://guangfu.bjx.com.cn/yw/",
+            "image": null,
+            "errorMessage": "object.i: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator('.cc-list-content li') to be visible\n\n",
+            "errorAt": "2026-03-24T09:51:13.872Z",
+            "ownerUserId": null
+          },
+          {
+            "type": "feed",
+            "id": "62791006416355328",
+            "url": "rsshub://bjx/gf/sc",
+            "title": "北极星太阳能光大网市场",
+            "description": "北极星太阳能光大网市场 - Powered by RSSHub",
+            "siteUrl": "https://guangfu.bjx.com.cn/sc/",
+            "image": null,
+            "errorMessage": "this route is empty, please check the original site or <a href=\"https://github.com/DIYgod/RSSHub/issues/new/choose\">create an issue</a>\n",
+            "errorAt": "2026-03-24T07:22:37.547Z",
+            "ownerUserId": null
+          }
+        ],
+        "test": {
+          "code": 1,
+          "message": "AssertionError: expected 503 to be 200 // Object.is equality\n    at /home/runner/work/RSSHub/RSSHub/lib/app.test.ts:138:41\n    at async file:///home/runner/work/RSSHub/RSSHub/node_modules/.pnpm/vitest@5.1.1_@opentelemetry+api@1.10.0_@types+node@26.6.6_@vitest+coverage-v8@5.1.1_jsd_e61169ed8f336e916c9913831c3c5bb1/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:2864:20"
         }
       }
     }
