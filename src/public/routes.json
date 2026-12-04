@@ -163603,13 +163603,49 @@
     "name": "腾讯",
     "url": "tencent.com",
     "categories": [
-      "game",
       "programming",
+      "game",
       "new-media",
       "program-update"
     ],
     "heat": 951,
     "routes": {
+      "/tencent/hunyuan/research/:lang?": {
+        "path": "/hunyuan/research/:lang?",
+        "name": "Hunyuan Research",
+        "url": "hunyuan.tencent.com/research",
+        "maintainers": [
+          "ljh12138164"
+        ],
+        "example": "/tencent/hunyuan/research",
+        "parameters": {
+          "lang": "Language: `zh` (default) or `en`."
+        },
+        "description": "Full articles on model releases and research, including formulas, tables, images, audio, and videos. Defaults to Chinese; use `en` for English. Returns up to 20 articles by default; use the common `limit` parameter for up to 100 articles.",
+        "categories": [
+          "programming"
+        ],
+        "radar": [
+          {
+            "source": [
+              "hunyuan.tencent.com/research",
+              "hunyuan.tencent.com/blog"
+            ],
+            "target": "/hunyuan/research"
+          }
+        ],
+        "location": "hunyuan-research.ts",
+        "addedAt": "2026-12-04T16:21:10.000Z",
+        "heat": 0,
+        "topFeeds": [],
+        "zh": {
+          "name": "混元研究",
+          "description": "获取模型发布与研究文章全文，保留正文中的公式、表格、图片和音视频。默认中文，传入 `en` 切换英文。默认最多返回 20 篇，可通过通用参数 `limit` 请求最多 100 篇。",
+          "parameters": {
+            "lang": "语言：`zh`（默认）或 `en`。"
+          }
+        }
+      },
       "/tencent/pvp/newsindex/:type": {
         "path": "/pvp/newsindex/:type",
         "name": "新闻中心",
