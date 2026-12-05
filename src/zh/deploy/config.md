@@ -166,6 +166,8 @@ healthcheck:
 
 `PLAYWRIGHT_CDP_ENDPOINT`: Node 部署使用的 Chromium [Chrome DevTools Protocol 地址](https://playwright.dev/docs/api/class-browsertype#browser-type-connect-over-cdp)。Docker Compose 的 Browserless V2 服务使用 `ws://browserless:3000?token=<token>`，其中 token 必须与 Browserless 服务的 `TOKEN` 一致。在 Node 中，此配置优先于 `PLAYWRIGHT_WS_ENDPOINT` 和本地启动的浏览器。Worker 使用 `PLAYWRIGHT_WS_ENDPOINT` 或 Browser Run 绑定。
 
+连接已运行的远程 Chromium 实例时，将 `PLAYWRIGHT_CDP_ENDPOINT` 设为完整的浏览器级 CDP WebSocket URL。保留服务提供的路径和认证查询参数，并通过部署环境的密钥配置保存该值。例如，[Cloudbrowser 连接指南](https://cloudbrowser.tv/docs/connections)介绍了如何获取运行中浏览器的 CDP URL。RSSHub 会在该实例上创建新的浏览器上下文，因此路由无法访问默认上下文中的标签页、Cookie 和本地存储。
+
 `CHROMIUM_EXECUTABLE_PATH`: Playwright 启动本地 Chromium 或 Chrome 时使用的可执行文件路径。只有在未配置 CDP 或 WebSocket 地址时生效。Docker 部署使用本地浏览器时，可选择 `chromium-bundled` 镜像。
 
 `TITLE_LENGTH_LIMIT`: 限制输出标题的字节长度，一个英文字符的长度为 1 字节，部分语言如中文，日文，韩文或阿拉伯文等，统一算作 2 字节，默认 `150`
