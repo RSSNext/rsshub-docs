@@ -166,6 +166,8 @@ Configs in this sections are in beta stage, and **are turn off by default**. Ple
 
 `PLAYWRIGHT_CDP_ENDPOINT`: Chromium [Chrome DevTools Protocol endpoint](https://playwright.dev/docs/api/class-browsertype#browser-type-connect-over-cdp) for Node deployments. The Docker Compose Browserless V2 service uses `ws://browserless:3000?token=<token>`, where the token must match the Browserless service's `TOKEN`. In Node, this setting takes precedence over `PLAYWRIGHT_WS_ENDPOINT` and a locally launched browser. Workers use `PLAYWRIGHT_WS_ENDPOINT` or their Browser Run binding instead.
 
+For an existing remote Chromium instance, set `PLAYWRIGHT_CDP_ENDPOINT` to its complete browser-level CDP WebSocket URL. Keep any provider-issued path and authentication query parameters, and store the value as a deployment secret. For example, [Cloudbrowser’s connection guide](https://cloudbrowser.tv/docs/connections) shows how to obtain a CDP URL for a running browser. RSSHub opens a fresh browser context on that instance, so tabs, cookies, and local storage from its default context are unavailable to RSSHub routes.
+
 `CHROMIUM_EXECUTABLE_PATH`: path to the local Chromium or Chrome executable used by Playwright. It applies when neither a CDP nor a WebSocket endpoint is configured. For Docker deployments that use a local browser, use the `chromium-bundled` image.
 
 `TITLE_LENGTH_LIMIT`: limit the length of feed title generated in bytes, an English alphabet counts as 1 byte, the rest such as Chinese, Japanese, Korean or Arabic counts as 2 bytes by design, default to `150`
