@@ -5,12 +5,14 @@
     "docs:dev": "vitepress dev",
     "docs:preview": "vitepress preview",
     "fmt": "oxfmt",
-    "fmt:check": "oxfmt --check"
+    "fmt:check": "oxfmt --check",
+    "spell": "cspell --no-progress ."
   },
   "devDependencies": {
     "@intlify/unplugin-vue-i18n": "11.2.9",
     "@types/json-schema": "7.0.15",
     "@types/node": "26.6.11",
+    "cspell": "10.7.0",
     "hono": "4.13.23",
     "markdown-it": "15.0.3",
     "markdown-it-container": "4.0.0",

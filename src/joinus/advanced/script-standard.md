@@ -275,7 +275,7 @@ RSSHub appends the name of all route namespace folders in front of the actual ro
 
 ### Registering a Route
 
-To register a route, the `router.ts` file should export a method that provides a  Hoho route handler.
+To register a route, the `router.ts` file should export a method that provides a  Hono route handler.
 
 ### Maintainer List
 

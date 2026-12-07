@@ -371,7 +371,7 @@ helm install my-release nsl/rsshub
 要升级 my-release RSSHub 部署：
 
 ```bash
-helm upgade my-release nsl/rsshub
+helm upgrade my-release nsl/rsshub
 ```
 
 ### 移除

@@ -380,7 +380,7 @@ helm install my-release nsl/rsshub
 To upgrade the my-release RSSHub deployment:
 
 ```bash
-helm upgade my-release nsl/rsshub
+helm upgrade my-release nsl/rsshub
 ```
 
 ### Uninstall
@@ -743,7 +743,7 @@ If you would like to test routes or avoid IP limits, etc., you may build your ow
 
 -   [DockerHub](https://hub.docker.com) account required
 -   [Play with Docker](https://labs.play-with-docker.com/) instance will last for 4 hours at most. It should only be used for testing purpose
--   If deploy success but port cannot be auto-deteced，please click the `open port` button on the top and type `1200`
+-   If deploy success but port cannot be auto-detected，please click the `open port` button on the top and type `1200`
 -   Sometimes PWD won't work as expected. If you encounter blank screen after `Start`, or some error during initialization, please retry
 
 :::
