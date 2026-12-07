@@ -59,11 +59,10 @@
 </template>
 
 <script setup lang="ts">
-import { useRoute } from 'vitepress';
-import { ref, computed, onMounted, watch } from 'vue';
+import { useData, useRoute } from 'vitepress';
+import { ref, computed, onMounted } from 'vue';
 
 import { renderMarkdown } from '../composables/markdown';
-import { loadRoutesData } from '../composables/routesData';
 import { useLocale } from '../composables/useLocale';
 import { slugify } from '../slugify';
 import Route from './Route.vue';
@@ -134,41 +133,16 @@ const getNamespaceFromPath = () => {
 
 const currentNamespaceId = computed(() => props.namespaceId || getNamespaceFromPath());
 
-const namespace = ref<NamespaceData | null>(null);
-const categories = ref<Category[]>([]);
+const { params } = useData();
 const loading = ref(true);
-const routesData = ref<Record<string, NamespaceData>>({});
 
-onMounted(async () => {
-  await loadData();
+onMounted(() => {
+  loading.value = false;
 });
 
-watch(currentNamespaceId, async () => {
-  updateNamespace();
-});
+const namespace = computed<NamespaceData | null>(() => (loading.value ? null : (params.value?.data ?? null)));
 
-async function loadData() {
-  loading.value = true;
-  try {
-    [routesData.value, categories.value] = await loadRoutesData();
-    updateNamespace();
-  } catch (e) {
-    console.error('Failed to load data:', e);
-    namespace.value = null;
-  } finally {
-    loading.value = false;
-  }
-}
-
-function updateNamespace() {
-  const nsId = currentNamespaceId.value;
-  namespace.value = routesData.value[nsId] || null;
-}
-
-const namespaceCategories = computed(() => {
-  if (!namespace.value) return [];
-  return categories.value.filter((cat) => namespace.value?.categories.includes(cat.id));
-});
+const namespaceCategories = computed<Category[]>(() => params.value?.categories ?? []);
 
 const sortedRoutes = computed(() => {
   if (!namespace.value) return {};

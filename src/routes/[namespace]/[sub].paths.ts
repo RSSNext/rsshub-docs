@@ -1,6 +1,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
+import { namespaceParams } from '../../../.vitepress/config/namespaceParams.ts';
+
 export default {
   async paths() {
     // Read routes.json from public directory during build
@@ -20,7 +22,7 @@ export default {
       .map((namespace) => {
         const [ns, sub] = namespace.split('/');
         return {
-          params: { namespace: ns, sub },
+          params: { namespace: ns, sub, ...namespaceParams(routes[namespace]) },
         };
       });
   },

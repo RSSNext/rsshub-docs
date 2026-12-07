@@ -62,7 +62,7 @@
         <div class="namespace-info">
           <div class="namespace-name">{{ getLocalizedName(ns) }}</div>
           <div class="namespace-meta">
-            <span class="route-count">{{ Object.keys(ns.routes).length }} {{ t('namespace.routeCount') }}</span>
+            <span class="route-count">{{ ns.routes.length }} {{ t('namespace.routeCount') }}</span>
             <span v-if="ns.heat" class="heat-badge">{{ formatHeat(ns.heat) }}</span>
           </div>
         </div>
@@ -113,7 +113,7 @@ interface NamespaceData {
   url?: string;
   categories: string[];
   heat: number;
-  routes: Record<string, RouteData>;
+  routes: RouteData[];
   zh?: {
     name?: string;
   };
@@ -239,7 +239,7 @@ function namespaceMatchesFeatureFilters(ns: NamespaceData): boolean {
   if (activeFilters.length === 0) return true;
 
   // Namespace must have at least one route matching ALL active filters
-  return Object.values(ns.routes).some((route) => activeFilters.every((feature) => routeHasFeature(route, feature)));
+  return ns.routes.some((route) => activeFilters.every((feature) => routeHasFeature(route, feature)));
 }
 
 const filteredNamespaces = computed(() => {
@@ -259,7 +259,7 @@ const filteredNamespaces = computed(() => {
         ns.id.toLowerCase().includes(query) ||
         ns.zh?.name?.toLowerCase().includes(query);
 
-      const routeMatch = Object.values(ns.routes).some(
+      const routeMatch = ns.routes.some(
         (route) => route.name.toLowerCase().includes(query) || route.zh?.name?.toLowerCase().includes(query),
       );
 
