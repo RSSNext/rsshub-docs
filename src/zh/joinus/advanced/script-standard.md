@@ -273,7 +273,7 @@ RSSHub 会将所有路由命名空间的文件夹名附加到路由前面。路�
 
 ### 注册路由
 
-J`router.ts` 文件应导出一个方法，提供一个 Hono route handler。
+`router.ts` 文件应导出一个方法，提供一个 Hono route handler。
 
 ### 维护者列表
 
