@@ -380,7 +380,7 @@ helm install my-release nsl/rsshub
 To upgrade the my-release RSSHub deployment:
 
 ```bash
-helm upgade my-release nsl/rsshub
+helm upgrade my-release nsl/rsshub
 ```
 
 ### Uninstall
@@ -733,17 +733,13 @@ Run RSSHub from just $1/month. Includes automatic updates and $5 free starting c
 
 To deploy the [docker-compose.yml](https://github.com/DIYgod/RSSHub/blob/master/docker-compose.yml) above as it is, run `pethost deploy` in its folder with the [Pethost CLI](https://pethost.dev/docs/cli/). See the [Pethost guide](https://pethost.dev/blog/self-host-rsshub/) for configuration and updates.
 
-## Deploy to Weeny.Cloud
+## Deploy to Weeny Cloud
 
-Run RSSHub with Redis on your own VM behind private HTTPS. The template supports feed routes that run without a browser.
+Run RSSHub and Redis on your own VM behind private HTTPS. The template supports routes that do not require a browser.
 
-[![Deploy on Weeny.Cloud](https://weeny.cloud/deploy-on-weeny-cloud.svg)](https://weeny.cloud/deploy/rsshub)
+[![Deploy on Weeny Cloud](https://weeny.cloud/deploy-on-weeny-cloud.svg)](https://weeny.cloud/deploy/rsshub)
 
-## Deploy to Simafri
-
-[Simafri](https://www.simafri.com) publishes a [step-by-step guide](https://www.simafri.com/en/guides/self-host-rsshub/) to run the [docker-compose.yml](https://github.com/DIYgod/RSSHub/blob/master/docker-compose.yml) above, with Redis, Browserless and an access key, on its managed VPS behind HTTPS, where its teams keep the server up to date, monitor it and back it up every night.
-
-[![Self-host on Simafri](https://www.simafri.com/assets/img/self-host-on-simafri.svg)](https://www.simafri.com/en/guides/self-host-rsshub/)
+See the [Weeny Cloud deployment guide](https://weeny.cloud/recipes/rsshub) for setup and updates.
 
 ## Play with Docker
 
@@ -755,7 +751,7 @@ If you would like to test routes or avoid IP limits, etc., you may build your ow
 
 -   [DockerHub](https://hub.docker.com) account required
 -   [Play with Docker](https://labs.play-with-docker.com/) instance will last for 4 hours at most. It should only be used for testing purpose
--   If deploy success but port cannot be auto-deteced，please click the `open port` button on the top and type `1200`
+-   If deploy success but port cannot be auto-detected，please click the `open port` button on the top and type `1200`
 -   Sometimes PWD won't work as expected. If you encounter blank screen after `Start`, or some error during initialization, please retry
 
 :::

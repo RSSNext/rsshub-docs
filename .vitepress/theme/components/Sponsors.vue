@@ -3,7 +3,7 @@
     <div class="container">
       <div class="header">
         <div class="message">
-          RSSHub is the world's largest RSS nework, collectively brought by contributors around the globe.
+          RSSHub is the world's largest RSS network, collectively brought by contributors around the globe.
         </div>
       </div>
       <div class="sponsors">

@@ -4,12 +4,35 @@ on:
     branches: ['main']
   pull_request:
     branches: ['main']
+  pull_request_target:
+    types: [opened]
 
 permissions:
   contents: read
 
 jobs:
+  agentscan:
+    if: github.event_name == 'pull_request_target'
+    permissions:
+      contents: read
+      issues: write
+      pull-requests: write
+    runs-on: ubuntu-slim
+    timeout-minutes: 10
+    steps:
+      - name: AgentScan
+        uses: MatteoGabriele/agentscan-action@v2.8.0
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          trusted-author-associations: 'collaborator,member,owner'
+          label-community-flagged: spam
+          label-mixed: spam
+          label-automation: spam
+          auto-close: true
+          auto-close-classifications: automation,mixed
+
   build:
+    if: github.event_name != 'pull_request_target'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:

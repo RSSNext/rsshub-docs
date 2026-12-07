@@ -116,7 +116,7 @@ healthcheck:
 
 We are currently testing out a new format, providing end-user with more flexibility. For more info, please refer to [Parameters->Multimedia processing](/guide/parameters#parameters-multimedia-processing).
 
-When using our new config, please leave the following environment vairable blank. By default, image hotlink template will be forced when present.
+When using our new config, please leave the following environment variable blank. By default, image hotlink template will be forced when present.
 
 :::
 
@@ -130,7 +130,7 @@ When using our new config, please leave the following environment vairable blank
 
 `HOTLINK_INCLUDE_PATHS` and `HOTLINK_EXCLUDE_PATHS` match the root path and all recursive sub-paths of the route, but not substrings. Note that the path must start with `/` and end without `/`.
 
-e.g. `/example`, `/example/sub` and `/example/anthoer/sub/route` will be matched by `/example`, but `/example_route` will not be matched.
+e.g. `/example`, `/example/sub` and `/example/another/sub/route` will be matched by `/example`, but `/example_route` will not be matched.
 
 It is also valid to contain route parameters, e.g. `/weibo/user/2612249974`.
 

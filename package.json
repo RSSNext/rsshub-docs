@@ -5,20 +5,22 @@
     "docs:dev": "vitepress dev",
     "docs:preview": "vitepress preview",
     "fmt": "oxfmt",
-    "fmt:check": "oxfmt --check"
+    "fmt:check": "oxfmt --check",
+    "spell": "cspell --no-progress ."
   },
   "devDependencies": {
-    "@intlify/unplugin-vue-i18n": "11.2.8",
+    "@intlify/unplugin-vue-i18n": "11.2.9",
     "@types/json-schema": "7.0.15",
     "@types/node": "26.6.11",
+    "cspell": "10.7.0",
     "hono": "4.13.23",
     "markdown-it": "15.0.3",
     "markdown-it-container": "4.0.0",
     "oxfmt": "0.81.0",
     "pinyin-pro": "3.29.5",
     "vitepress": "2.0.0-alpha.21",
-    "vue": "3.5.46",
-    "vue-i18n": "11.4.24"
+    "vue": "3.5.47",
+    "vue-i18n": "11.4.25"
   },
   "packageManager": "pnpm@12.15.0+sha512.b3951d6d6ff4a9f13dc7cf56cd28d2b8eb37dbcc9c68e52e1e1191873ea9f82a017287ab50baadc5ccc494f036c67c0e47eb13608c2fa36f47711b61ea128e61"
 }

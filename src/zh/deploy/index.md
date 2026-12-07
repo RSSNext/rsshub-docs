@@ -371,7 +371,7 @@ helm install my-release nsl/rsshub
 要升级 my-release RSSHub 部署：
 
 ```bash
-helm upgade my-release nsl/rsshub
+helm upgrade my-release nsl/rsshub
 ```
 
 ### 移除
@@ -731,17 +731,13 @@ Sealos 模板会部署 RSSHub、Redis 缓存、Browserless、Redis 持久化存�
 
 如需直接部署上文的 [docker-compose.yml](https://github.com/DIYgod/RSSHub/blob/master/docker-compose.yml)，可安装 [Pethost CLI](https://pethost.dev/docs/cli/)，在该文件所在目录运行 `pethost deploy`。配置与更新可参见 [Pethost 指南](https://pethost.dev/blog/self-host-rsshub/)。
 
-## 部署到 Weeny.Cloud
+## 部署到 Weeny Cloud
 
-在自己的虚拟机上运行 RSSHub 和 Redis，通过私有 HTTPS 访问。该模板支持无需浏览器的路由。
+在自己的虚拟机上通过私有 HTTPS 运行 RSSHub 和 Redis。该模板支持无需浏览器的路由。
 
-[![Deploy on Weeny.Cloud](https://weeny.cloud/deploy-on-weeny-cloud.svg)](https://weeny.cloud/deploy/rsshub)
+[![Deploy on Weeny Cloud](https://weeny.cloud/deploy-on-weeny-cloud.svg)](https://weeny.cloud/deploy/rsshub)
 
-## 部署到 Simafri
-
-[Simafri](https://www.simafri.com) 发布了一份[分步指南](https://www.simafri.com/en/guides/self-host-rsshub/)（英文），介绍如何在其托管 VPS 上运行上文的 [docker-compose.yml](https://github.com/DIYgod/RSSHub/blob/master/docker-compose.yml)（包含 Redis、Browserless 和访问密钥），并通过 HTTPS 提供访问；服务器的更新、监控和每晚备份由 Simafri 团队负责。
-
-[![Self-host on Simafri](https://www.simafri.com/assets/img/self-host-on-simafri.svg)](https://www.simafri.com/en/guides/self-host-rsshub/)
+如需配置与更新说明，请参见 [Weeny Cloud 部署指南](https://weeny.cloud/recipes/rsshub)。
 
 ## Play with Docker
 

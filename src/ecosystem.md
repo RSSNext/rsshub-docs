@@ -12,7 +12,7 @@
 
 - [RSSAid](https://github.com/LeetaoGoooo/RSSAid): RSSAid is a complementary app for RSSHub built with Flutter
 
-- [Easy-to-RSS](https://github.com/idealclover/Easy-to-RSS): Chrome/Firefox Extension to retreive RSS feeds URLs from WebSite, RSSHub supported
+- [Easy-to-RSS](https://github.com/idealclover/Easy-to-RSS): Chrome/Firefox Extension to retrieve RSS feeds URLs from WebSite, RSSHub supported
 
 ## Integration
 

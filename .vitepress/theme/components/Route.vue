@@ -75,8 +75,7 @@
       </ul>
     </div>
     <p class="path" style="display: flex; align-items: center; gap: 8px">
-      🛎️ {{ t('route.route') }}<code>/{{ namespace + data.path }}</code
-      >{{ ' ' }}
+      🛎️ {{ t('route.route') }}<code>/{{ namespace + data.path }}</code>{{ ' ' }}
       <CopyButton :text="`/${namespace}${data.path}`" />
       <a
         v-if="data.categories?.includes('popular')"
@@ -145,8 +144,7 @@
       <p>⚙️ {{ t('route.deploymentConfigs') }}</p>
       <ul>
         <li v-for="(item, index) in data.features.requireConfig" :key="index" class="params">
-          <code>{{ item.name }}</code
-          >,{{ ' ' }}
+          <code>{{ item.name }}</code>,{{ ' ' }}
           {{ item.optional ? t('config.optional') : t('config.required') }}
           {{ ' - ' }}
           <span v-html="renderMarkdown(item.description, true, t)" />

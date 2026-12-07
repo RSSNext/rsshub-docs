@@ -20,39 +20,39 @@ sidebar_position: 1
 | **`link`**        | *（推荐）* 与源关联的网站网址，应链接到一个可读的网站 | `https://rsshub.app`  | A, J, R |
 | **`description`** | *（可选）* 源的摘要，应为纯文本   | 如果未指定，默认为 **`title`** | J, R |
 | **`language`**    | *（可选）* 源的主要语言，应为 [RSS语言代码](https://www.rssboard.org/rss-language-codes) 或 ISO 639 语言代码之一 | `zh-cn`               | J, R |
-| **`image`**       | *（推荐）* 表示频道的高清图片的网址 | `undefinded` | J, R |
-| **`icon`**        | *（可选）* Atom 源的图标           | `undefinded` | J |
-| **`logo`**        | *（可选）* RSS 源的标志           | `undefinded` | J |
-| **`subtitle`**    | *（可选）* Atom 源的副标题         | `undefinded` | A |
+| **`image`**       | *（推荐）* 表示频道的高清图片的网址 | `undefined` | J, R |
+| **`icon`**        | *（可选）* Atom 源的图标           | `undefined` | J |
+| **`logo`**        | *（可选）* RSS 源的标志           | `undefined` | J |
+| **`subtitle`**    | *（可选）* Atom 源的副标题         | `undefined` | A |
 | **`author`**      | *（可选）* Atom 源的作者或 JSON Feed 的作者 | `RSSHub`     | A, J |
-| **`itunes_author`** | *（可选）* 播客源的作者       | `undefinded` | R |
-| **`itunes_category`** | *（可选）* 播客源的分类   | `undefinded` | R |
-| **`itunes_explicit`** | *（可选）* 播客源是否含有煽情露骨内容     | `undefinded` | R |
-| **`allowEmpty`** | *（可选）* 是否允许空源。如果设置为 `true`，即使没有文章，也会生成源 | `undefinded` | A, J, R |
+| **`itunes_author`** | *（可选）* 播客源的作者       | `undefined` | R |
+| **`itunes_category`** | *（可选）* 播客源的分类   | `undefined` | R |
+| **`itunes_explicit`** | *（可选）* 播客源是否含有煽情露骨内容     | `undefined` | R |
+| **`allowEmpty`** | *（可选）* 是否允许空源。如果设置为 `true`，即使没有文章，也会生成源 | `undefined` | A, J, R |
 
 在 RSS 订阅源中，每个条目都由描述它的一组字段表示。下表列出了可用的字段：
 
 | 字段            | 描述                       | 默认值   | 兼容性  |
 | :----------      | :----------              | :------ | :------ |
-| **`title`**       | *（必填）* 条目的标题，应仅使用纯文本         | `undefinded` | A, J, R |
-| **`link`**        | *（推荐）* 条目的链接，应链接到可读的网站 | `undefinded` | A, J, R |
-| **`description`** | *（推荐）* 条目的内容。对于 Atom 订阅，应是 `atom:content` 元素。对于 JSON Feed，应是 `content_html` 字段 | `undefinded` | A, J, R |
-| **`author`**      | *（可选）* 条目的作者                         | `undefinded` | A, J, R |
-| **`category`**    | *（可选）* 条目的分类。字符串或字符串数组皆可 | `undefinded` | A, J, R |
+| **`title`**       | *（必填）* 条目的标题，应仅使用纯文本         | `undefined` | A, J, R |
+| **`link`**        | *（推荐）* 条目的链接，应链接到可读的网站 | `undefined` | A, J, R |
+| **`description`** | *（推荐）* 条目的内容。对于 Atom 订阅，应是 `atom:content` 元素。对于 JSON Feed，应是 `content_html` 字段 | `undefined` | A, J, R |
+| **`author`**      | *（可选）* 条目的作者                         | `undefined` | A, J, R |
+| **`category`**    | *（可选）* 条目的分类。字符串或字符串数组皆可 | `undefined` | A, J, R |
 | **`guid`**        | *（可选）* 条目的唯一标识符 | **`link || title`**  | A, J, R |
-| **`pubDate`**     | *（推荐）* 条目的发布日期，应该 [遵从规范](/zh/joinus/advanced/pub-date) 是 [Temporal.Instant](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Temporal/Instant) | `undefinded` | A, J, R |
-| **`updated`**     | *（可选）* 条目的最后修改日期，应该是 [Temporal.Instant](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Temporal/Instant) | `undefinded` | A, J |
-| **`itunes_item_image`** | *（可选）* 条目相关联的图片的网址 | `undefinded` | R |
-| **`itunes_duration`** | *（可选）* 音频或视频条目的长度，应为数字。格式为 `mm:ss` 或 `H:mm:ss` 的字符串会被转换为秒。 | `undefinded` | J, R |
-| **`enclosure_url`** | *（可选）* 条目相关联的附件的网址 | `undefinded` | A, J, R |
-| **`enclosure_length`** | *（可选）* 附件文件的大小（以 **byte** 为单位），应为数字 | `undefinded` | A, J, R |
-| **`enclosure_type`** | *（可选）* 附件文件的 MIME 类型，应为字符串 | `undefinded` | A, J, R |
+| **`pubDate`**     | *（推荐）* 条目的发布日期，应该 [遵从规范](/zh/joinus/advanced/pub-date) 是 [Temporal.Instant](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Temporal/Instant) | `undefined` | A, J, R |
+| **`updated`**     | *（可选）* 条目的最后修改日期，应该是 [Temporal.Instant](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Temporal/Instant) | `undefined` | A, J |
+| **`itunes_item_image`** | *（可选）* 条目相关联的图片的网址 | `undefined` | R |
+| **`itunes_duration`** | *（可选）* 音频或视频条目的长度，应为数字。格式为 `mm:ss` 或 `H:mm:ss` 的字符串会被转换为秒。 | `undefined` | J, R |
+| **`enclosure_url`** | *（可选）* 条目相关联的附件的网址 | `undefined` | A, J, R |
+| **`enclosure_length`** | *（可选）* 附件文件的大小（以 **byte** 为单位），应为数字 | `undefined` | A, J, R |
+| **`enclosure_type`** | *（可选）* 附件文件的 MIME 类型，应为字符串 | `undefined` | A, J, R |
 | **`attachments`** | *（可选）* 附件对象数组，包含直链 `url`、`mime_type` 和可选的 `title`、`size_in_bytes`、`duration_in_seconds`。Atom 和 JSON Feed 输出所有附件；RSS 使用第一个附件作为未指定 enclosure 时的后备。 | `undefined` | A, J, R |
-| **`upvotes`** | *（可选）* 条目的赞数，应为数字 | `undefinded` | A |
-| **`downvotes`** | *（可选）* 条目的踩数，应为数字 | `undefinded` | A |
-| **`comments`** | *（可选）* 条目的评论数，应为数字 | `undefinded` | A |
-| **`media.*`** | *（可选）* 条目相关的媒体。更多详情请参见 [媒体 RSS](https://www.rssboard.org/media-rss) | `undefinded` | R |
-| **`doi`** | *（可选）* 条目的数字对象标识符 (DOI)，应为格式为 `10.xxx/xxxxx.xxxx` 的字符串 | `undefinded` | R |
+| **`upvotes`** | *（可选）* 条目的赞数，应为数字 | `undefined` | A |
+| **`downvotes`** | *（可选）* 条目的踩数，应为数字 | `undefined` | A |
+| **`comments`** | *（可选）* 条目的评论数，应为数字 | `undefined` | A |
+| **`media.*`** | *（可选）* 条目相关的媒体。更多详情请参见 [媒体 RSS](https://www.rssboard.org/media-rss) | `undefined` | R |
+| **`doi`** | *（可选）* 条目的数字对象标识符 (DOI)，应为格式为 `10.xxx/xxxxx.xxxx` 的字符串 | `undefined` | R |
 
 <span id="item-authors"></span>
 

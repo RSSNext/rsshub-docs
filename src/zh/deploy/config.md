@@ -130,7 +130,7 @@ healthcheck:
 
 `HOTLINK_INCLUDE_PATHS` 和 `HOTLINK_EXCLUDE_PATHS` 均匹配路由根路径及其所有递归子路径，但并非子字符串匹配。注意必须以 `/` 开头，且结尾不需要 `/`。
 
-例：`/example`, `/example/sub` 和 `/example/anthoer/sub/route` 均可被 `/example` 匹配，但 `/example_route` 不会被匹配。
+例：`/example`, `/example/sub` 和 `/example/another/sub/route` 均可被 `/example` 匹配，但 `/example_route` 不会被匹配。
 
 也可带有路由参数，如 `/weibo/user/2612249974` 也是合法的。
 
