@@ -369,7 +369,6 @@ function handleImageError(e: Event) {
   color: var(--vp-c-text-1);
   cursor: pointer;
   min-width: 120px;
-  height: 100%;
 }
 
 .feature-filters {
