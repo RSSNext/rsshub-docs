@@ -737,7 +737,7 @@ To deploy the [docker-compose.yml](https://github.com/DIYgod/RSSHub/blob/master/
 
 Run RSSHub and Redis on your own VM behind private HTTPS. The template supports routes that do not require a browser.
 
-[![Deploy on Weeny Cloud](https://weeny.cloud/deploy-on-weeny-cloud.svg)](https://weeny.cloud/deploy/rsshub)
+[![Deploy on Weeny Cloud](/img/deploy-on-weeny-cloud.svg)](https://weeny.cloud/deploy/rsshub)
 
 See the [Weeny Cloud deployment guide](https://weeny.cloud/recipes/rsshub) for setup and updates.
 

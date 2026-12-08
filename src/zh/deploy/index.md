@@ -735,7 +735,7 @@ Sealos 模板会部署 RSSHub、Redis 缓存、Browserless、Redis 持久化存�
 
 在自己的虚拟机上通过私有 HTTPS 运行 RSSHub 和 Redis。该模板支持无需浏览器的路由。
 
-[![Deploy on Weeny Cloud](https://weeny.cloud/deploy-on-weeny-cloud.svg)](https://weeny.cloud/deploy/rsshub)
+[![Deploy on Weeny Cloud](/img/deploy-on-weeny-cloud.svg)](https://weeny.cloud/deploy/rsshub)
 
 如需配置与更新说明，请参见 [Weeny Cloud 部署指南](https://weeny.cloud/recipes/rsshub)。
 
