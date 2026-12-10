@@ -235114,67 +235114,6 @@
           "code": 0
         }
       },
-      "/zhihu/people/pins/:id": {
-        "path": "/people/pins/:id",
-        "name": "用户想法",
-        "maintainers": [
-          "xyqfer"
-        ],
-        "example": "/zhihu/people/pins/kan-dan-45",
-        "parameters": {
-          "id": "作者 id，可在用户主页 URL 中找到"
-        },
-        "categories": [
-          "social-media"
-        ],
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": true,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "source": [
-              "www.zhihu.com/people/:id/pins"
-            ]
-          }
-        ],
-        "location": "pin/people.ts",
-        "addedAt": "2018-12-26T10:35:10.000Z",
-        "heat": 70,
-        "topFeeds": [
-          {
-            "type": "feed",
-            "id": "108005640078193664",
-            "url": "rsshub://zhihu/people/pins/wang-hai-33-67",
-            "title": "王海的知乎想法",
-            "description": "王海的知乎想法 - Powered by RSSHub",
-            "siteUrl": "https://www.zhihu.com/people/wang-hai-33-67/pins",
-            "image": null,
-            "errorMessage": "[GET] \"https://api.zhihu.com/pins/wang-hai-33-67/moments?limit=10&offset=0\": 403 Forbidden\n",
-            "errorAt": "2026-06-27T10:29:22.098Z",
-            "ownerUserId": null
-          },
-          {
-            "type": "feed",
-            "id": "111705971907407872",
-            "url": "rsshub://zhihu/people/pins/mei-hao-wei-lai-9-78-87",
-            "title": "00后富一代的知乎想法",
-            "description": "00后富一代的知乎想法 - Powered by RSSHub",
-            "siteUrl": "https://www.zhihu.com/people/mei-hao-wei-lai-9-78-87/pins",
-            "image": null,
-            "errorMessage": null,
-            "errorAt": null,
-            "ownerUserId": null
-          }
-        ],
-        "test": {
-          "code": 0
-        }
-      },
       "/zhihu/xhu/people/answers/:hexId": {
         "path": "/xhu/people/answers/:hexId",
         "name": "xhu - 用户回答",
@@ -235858,6 +235797,67 @@
         "test": {
           "code": 1,
           "message": "AssertionError: expected 419892255716 to be less than 311040000000\n    at checkDate (/home/runner/work/RSSHub/RSSHub/lib/app.test.ts:147:21)\n    at checkRSS (/home/runner/work/RSSHub/RSSHub/lib/app.test.ts:172:13)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at /home/runner/work/RSSHub/RSSHub/lib/app.test.ts:191:17\n    at async file:///home/runner/work/RSSHub/RSSHub/node_modules/.pnpm/vitest@5.1.2_@opentelemetry+api@1.10.0_@types+node@26.6.11_@vitest+coverage-v8@5.1.2_js_a554cb66b144d3d7c8d1d358598753d8/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:2864:20"
+        }
+      },
+      "/zhihu/people/pins/:id": {
+        "path": "/people/pins/:id",
+        "name": "用户想法",
+        "maintainers": [
+          "xyqfer"
+        ],
+        "example": "/zhihu/people/pins/kan-dan-45",
+        "parameters": {
+          "id": "作者 id，可在用户主页 URL 中找到"
+        },
+        "categories": [
+          "social-media"
+        ],
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": true,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "www.zhihu.com/people/:id/pins"
+            ]
+          }
+        ],
+        "location": "pin/people.ts",
+        "addedAt": "2018-12-26T10:35:10.000Z",
+        "heat": 70,
+        "topFeeds": [
+          {
+            "type": "feed",
+            "id": "108005640078193664",
+            "url": "rsshub://zhihu/people/pins/wang-hai-33-67",
+            "title": "王海的知乎想法",
+            "description": "王海的知乎想法 - Powered by RSSHub",
+            "siteUrl": "https://www.zhihu.com/people/wang-hai-33-67/pins",
+            "image": null,
+            "errorMessage": "[GET] \"https://api.zhihu.com/pins/wang-hai-33-67/moments?limit=10&offset=0\": 403 Forbidden\n",
+            "errorAt": "2026-06-27T10:29:22.098Z",
+            "ownerUserId": null
+          },
+          {
+            "type": "feed",
+            "id": "111705971907407872",
+            "url": "rsshub://zhihu/people/pins/mei-hao-wei-lai-9-78-87",
+            "title": "00后富一代的知乎想法",
+            "description": "00后富一代的知乎想法 - Powered by RSSHub",
+            "siteUrl": "https://www.zhihu.com/people/mei-hao-wei-lai-9-78-87/pins",
+            "image": null,
+            "errorMessage": null,
+            "errorAt": null,
+            "ownerUserId": null
+          }
+        ],
+        "test": {
+          "code": 0
         }
       },
       "/zhihu/posts/:usertype/:id": {
