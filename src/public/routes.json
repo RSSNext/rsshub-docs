@@ -84646,6 +84646,40 @@
       }
     }
   },
+  "feedtrade": {
+    "name": "中国饲料行业信息网",
+    "url": "www.feedtrade.com.cn",
+    "categories": [
+      "finance"
+    ],
+    "heat": 0,
+    "routes": {
+      "/feedtrade/weekly": {
+        "path": "/weekly",
+        "name": "饲料周报",
+        "url": "www.feedtrade.com.cn/module/subscription/web/project/index?project_id=1",
+        "maintainers": [
+          "TonyRL"
+        ],
+        "example": "/feedtrade/weekly",
+        "categories": [
+          "finance"
+        ],
+        "radar": [
+          {
+            "source": [
+              "www.feedtrade.com.cn/module/subscription/web/project/index"
+            ],
+            "target": "/weekly"
+          }
+        ],
+        "location": "weekly.ts",
+        "addedAt": "2026-12-11T18:28:58.000Z",
+        "heat": 0,
+        "topFeeds": []
+      }
+    }
+  },
   "ff14": {
     "name": "FINAL FANTASY XIV",
     "url": "eu.finalfantasyxiv.com",
