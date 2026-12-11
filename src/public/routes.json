@@ -184222,7 +184222,8 @@
     "name": "浙江大学",
     "url": "physics.zju.edu.cn",
     "categories": [
-      "university"
+      "university",
+      "travel"
     ],
     "heat": 20,
     "routes": {
@@ -184613,6 +184614,57 @@
         "test": {
           "code": 0
         }
+      },
+      "/zju/zjumaa/exhibition/:type": {
+        "path": "/zjumaa/exhibition/:type",
+        "name": "展览信息",
+        "maintainers": [
+          "magazian"
+        ],
+        "example": "/zju/zjumaa/exhibition/dqzl",
+        "parameters": {
+          "type": "Exhibition type, supported values: dqzl（当前展览）、lszl（历史展览）、szzt（数字展厅）."
+        },
+        "categories": [
+          "travel"
+        ],
+        "radar": [
+          {
+            "source": [
+              "zjumaa.zju.edu.cn/:type/list.htm",
+              "zjumaa.zju.edu.cn/:type"
+            ],
+            "target": "/zjumaa/exhibition/:type"
+          }
+        ],
+        "location": "zjumaa/exhibition.tsx",
+        "addedAt": "2026-12-11T17:57:54.000Z",
+        "heat": 0,
+        "topFeeds": []
+      },
+      "/zju/zjumaa/notice": {
+        "path": "/zjumaa/notice",
+        "name": "通知公告",
+        "maintainers": [
+          "magazian"
+        ],
+        "example": "/zju/zjumaa/notice",
+        "categories": [
+          "travel"
+        ],
+        "radar": [
+          {
+            "source": [
+              "zjumaa.zju.edu.cn/71798/list.htm",
+              "zjumaa.zju.edu.cn/71798"
+            ],
+            "target": "/zjumaa/notice"
+          }
+        ],
+        "location": "zjumaa/news.ts",
+        "addedAt": "2026-12-11T17:57:54.000Z",
+        "heat": 0,
+        "topFeeds": []
       }
     }
   },
