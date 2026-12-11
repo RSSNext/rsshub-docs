@@ -13,7 +13,7 @@
     "@types/json-schema": "7.0.15",
     "@types/node": "26.6.11",
     "cspell": "10.7.0",
-    "hono": "4.13.23",
+    "hono": "5.0.0",
     "markdown-it": "15.0.3",
     "markdown-it-container": "4.0.0",
     "oxfmt": "0.82.0",
