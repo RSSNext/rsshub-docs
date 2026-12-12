@@ -4190,6 +4190,62 @@
       }
     }
   },
+  "foreverblog": {
+    "name": "十年之约",
+    "url": "www.foreverblog.cn",
+    "categories": [
+      "blog"
+    ],
+    "heat": 613,
+    "routes": {
+      "/foreverblog/feeds": {
+        "path": "/feeds",
+        "name": "最新文章",
+        "url": "www.foreverblog.cn/feeds.html",
+        "maintainers": [
+          "7Wate",
+          "a180285"
+        ],
+        "example": "/foreverblog/feeds",
+        "parameters": {},
+        "categories": [
+          "blog"
+        ],
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "www.foreverblog.cn/feeds.html"
+            ]
+          }
+        ],
+        "location": "feeds.ts",
+        "addedAt": "2024-02-29T17:24:49.000Z",
+        "heat": 613,
+        "topFeeds": [
+          {
+            "type": "feed",
+            "id": "53110725864198144",
+            "url": "rsshub://foreverblog/feeds",
+            "title": "十年之约——专题展示",
+            "description": "十年之约——专题展示 - Powered by RSSHub",
+            "siteUrl": "https://www.foreverblog.cn/feeds.html",
+            "image": null,
+            "errorMessage": "404 \n",
+            "errorAt": "2026-11-18T21:08:00.781Z",
+            "ownerUserId": null
+          }
+        ]
+      }
+    }
+  },
   "forwardfuture": {
     "name": "Forward Future",
     "url": "forwardfuture.com",
