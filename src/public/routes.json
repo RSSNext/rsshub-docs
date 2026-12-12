@@ -123718,6 +123718,43 @@
       }
     }
   },
+  "nahs": {
+    "name": "全国畜牧总站",
+    "url": "www.nahs.org.cn",
+    "categories": [
+      "government"
+    ],
+    "heat": 0,
+    "routes": {
+      "/nahs/jcyj/:category?": {
+        "path": "/jcyj/:category?",
+        "name": "监测预警",
+        "maintainers": [
+          "pseudoyu"
+        ],
+        "example": "/nahs/jcyj/gdsc",
+        "parameters": {
+          "category": "分类，见下表，默认为各地信息和市场动态"
+        },
+        "description": "| 各地信息和市场动态 | 价格行情 | 生产形势 | 工作信息 | 国际生产和贸易 |\n| ------------------ | -------- | -------- | -------- | -------------- |\n| gdsc               | jghq     | scxs     | jcgz     | gwsc           |",
+        "categories": [
+          "government"
+        ],
+        "radar": [
+          {
+            "source": [
+              "www.nahs.org.cn/jcyj/:category/"
+            ],
+            "target": "/jcyj/:category"
+          }
+        ],
+        "location": "jcyj.ts",
+        "addedAt": "2026-12-12T11:41:10.000Z",
+        "heat": 0,
+        "topFeeds": []
+      }
+    }
+  },
   "namoc": {
     "name": "National Art Museum of China",
     "url": "www.namoc.cn",
