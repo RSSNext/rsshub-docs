@@ -55521,6 +55521,170 @@
       }
     }
   },
+  "baobua": {
+    "name": "BaoBua",
+    "url": "baobua.net",
+    "description": "BaoBua.Net - Hot beauty girl pics, girls photos, free watch online hd photo sets",
+    "categories": [
+      "picture"
+    ],
+    "heat": 60,
+    "routes": {
+      "/baobua/category/:category": {
+        "path": "/category/:category",
+        "name": "Category",
+        "url": "baobua.net/",
+        "maintainers": [
+          "AiraNadih"
+        ],
+        "example": "/baobua/category/network",
+        "parameters": {
+          "category": "Category"
+        },
+        "categories": [
+          "picture"
+        ],
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "baobua.net/category/:category"
+            ],
+            "target": "/category/:category"
+          }
+        ],
+        "location": "category.ts",
+        "addedAt": "2025-04-04T10:44:05.000Z",
+        "heat": 49,
+        "topFeeds": [
+          {
+            "type": "feed",
+            "id": "146189302661421056",
+            "url": "rsshub://baobua/category/xiuren",
+            "title": "BaoBua - Category: xiuren",
+            "description": "BaoBua - Category: xiuren - Powered by RSSHub",
+            "siteUrl": "https://baobua.com/cat/xiuren/",
+            "image": null,
+            "errorMessage": "this route is empty, please check the original site or <a href=\"https://github.com/DIYgod/RSSHub/issues/new/choose\">create an issue</a>\nthis route is empty, please check the original site or <a href=\"https://github.com/DIYgod/RSSHub/issues/new/choose\">create an issue</a>\n",
+            "errorAt": "2025-09-16T08:27:34.576Z",
+            "ownerUserId": null
+          },
+          {
+            "type": "feed",
+            "id": "131254379451723776",
+            "url": "rsshub://baobua/category/network",
+            "title": "BaoBua - Category: network",
+            "description": "BaoBua - Category: network - Powered by RSSHub",
+            "siteUrl": "https://baobua.com/cat/network/",
+            "image": null,
+            "errorMessage": "this route is empty, please check the original site or <a href=\"https://github.com/DIYgod/RSSHub/issues/new/choose\">create an issue</a>\n",
+            "errorAt": "2025-09-16T09:16:48.457Z",
+            "ownerUserId": null
+          }
+        ],
+        "test": {
+          "code": 1,
+          "message": "AssertionError: expected 503 to be 200 // Object.is equality\n    at /home/runner/work/RSSHub/RSSHub/lib/app.test.ts:190:41\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async file:///home/runner/work/RSSHub/RSSHub/node_modules/.pnpm/vitest@5.1.2_@opentelemetry+api@1.10.0_@types+node@26.6.11_@vitest+coverage-v8@5.1.2_js_a554cb66b144d3d7c8d1d358598753d8/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:2864:20"
+        }
+      },
+      "/baobua/": {
+        "path": "/",
+        "name": "Latest",
+        "url": "baobua.net/",
+        "maintainers": [
+          "AiraNadih"
+        ],
+        "example": "/baobua",
+        "parameters": {},
+        "categories": [
+          "picture"
+        ],
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "baobua.net/"
+            ],
+            "target": ""
+          }
+        ],
+        "location": "latest.ts",
+        "addedAt": "2025-04-04T10:44:05.000Z",
+        "heat": 0,
+        "topFeeds": [],
+        "test": {
+          "code": 1,
+          "message": "AssertionError: expected 503 to be 200 // Object.is equality\n    at /home/runner/work/RSSHub/RSSHub/lib/app.test.ts:190:41\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async file:///home/runner/work/RSSHub/RSSHub/node_modules/.pnpm/vitest@5.1.2_@opentelemetry+api@1.10.0_@types+node@26.6.11_@vitest+coverage-v8@5.1.2_js_a554cb66b144d3d7c8d1d358598753d8/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:2864:20"
+        }
+      },
+      "/baobua/search/:keyword": {
+        "path": "/search/:keyword",
+        "name": "Search",
+        "url": "baobua.net/",
+        "maintainers": [
+          "AiraNadih"
+        ],
+        "example": "/baobua/search/cos",
+        "parameters": {
+          "keyword": "Keyword"
+        },
+        "categories": [
+          "picture"
+        ],
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "baobua.net/search"
+            ],
+            "target": "/search/:keyword"
+          }
+        ],
+        "location": "search.ts",
+        "addedAt": "2025-04-04T10:44:05.000Z",
+        "heat": 11,
+        "topFeeds": [
+          {
+            "type": "feed",
+            "id": "131498387978345472",
+            "url": "rsshub://baobua/search/cos",
+            "title": "BaoBua - Search: cos",
+            "description": "BaoBua - Search: cos - Powered by RSSHub",
+            "siteUrl": "https://baobua.com/search?q=cos",
+            "image": null,
+            "errorMessage": "this route is empty, please check the original site or <a href=\"https://github.com/DIYgod/RSSHub/issues/new/choose\">create an issue</a>\n",
+            "errorAt": "2025-09-16T08:49:09.640Z",
+            "ownerUserId": null
+          }
+        ],
+        "test": {
+          "code": 1,
+          "message": "AssertionError: expected 503 to be 200 // Object.is equality\n    at /home/runner/work/RSSHub/RSSHub/lib/app.test.ts:190:41\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async file:///home/runner/work/RSSHub/RSSHub/node_modules/.pnpm/vitest@5.1.2_@opentelemetry+api@1.10.0_@types+node@26.6.11_@vitest+coverage-v8@5.1.2_js_a554cb66b144d3d7c8d1d358598753d8/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:2864:20"
+        }
+      }
+    }
+  },
   "baoyu": {
     "name": "宝玉",
     "url": "baoyu.io",
