@@ -50355,182 +50355,6 @@
       }
     }
   },
-  "anthropic": {
-    "name": "Anthropic",
-    "url": "anthropic.com",
-    "categories": [
-      "programming",
-      "popular"
-    ],
-    "heat": 5628,
-    "routes": {
-      "/anthropic/engineering": {
-        "path": "/engineering",
-        "name": "Engineering",
-        "url": "www.anthropic.com/engineering",
-        "maintainers": [
-          "TonyRL"
-        ],
-        "example": "/anthropic/engineering",
-        "parameters": {},
-        "categories": [
-          "programming"
-        ],
-        "radar": [
-          {
-            "source": [
-              "www.anthropic.com/engineering",
-              "www.anthropic.com"
-            ]
-          }
-        ],
-        "location": "engineering.ts",
-        "addedAt": "2025-05-09T14:18:34.000Z",
-        "heat": 1082,
-        "topFeeds": [
-          {
-            "type": "feed",
-            "id": "145342595547962368",
-            "url": "rsshub://anthropic/engineering",
-            "title": "Anthropic Engineering",
-            "description": "Latest engineering posts from Anthropic - Powered by RSSHub",
-            "siteUrl": "https://www.anthropic.com/engineering",
-            "image": "https://www.anthropic.com/images/icons/apple-touch-icon.png",
-            "errorMessage": null,
-            "errorAt": null,
-            "ownerUserId": null
-          }
-        ],
-        "test": {
-          "code": 0
-        }
-      },
-      "/anthropic/news": {
-        "path": "/news",
-        "name": "News",
-        "url": "www.anthropic.com/news",
-        "maintainers": [
-          "etShaw-zh",
-          "goestav"
-        ],
-        "example": "/anthropic/news",
-        "parameters": {},
-        "categories": [
-          "programming",
-          "popular"
-        ],
-        "radar": [
-          {
-            "source": [
-              "www.anthropic.com/news",
-              "www.anthropic.com"
-            ]
-          }
-        ],
-        "location": "news.ts",
-        "addedAt": "2024-12-22T16:23:43.000Z",
-        "heat": 1391,
-        "topFeeds": [
-          {
-            "type": "feed",
-            "id": "93717878664708096",
-            "url": "rsshub://anthropic/news",
-            "title": "Anthropic News",
-            "description": "Latest news from Anthropic - Powered by RSSHub",
-            "siteUrl": "https://www.anthropic.com/news",
-            "image": null,
-            "errorMessage": null,
-            "errorAt": null,
-            "ownerUserId": null
-          }
-        ],
-        "test": {
-          "code": 0
-        }
-      },
-      "/anthropic/red": {
-        "path": "/red",
-        "name": "Frontier Red Team",
-        "url": "red.anthropic.com",
-        "maintainers": [
-          "shoeper"
-        ],
-        "example": "/anthropic/red",
-        "categories": [
-          "programming"
-        ],
-        "radar": [
-          {
-            "source": [
-              "red.anthropic.com"
-            ]
-          }
-        ],
-        "location": "red.ts",
-        "addedAt": "2026-01-03T14:14:53.000Z",
-        "heat": 19,
-        "topFeeds": [
-          {
-            "type": "feed",
-            "id": "230531103133701120",
-            "url": "rsshub://anthropic/red",
-            "title": "Anthropic Frontier Red Team",
-            "description": "Anthropic Frontier Red Team - Powered by RSSHub",
-            "siteUrl": "https://red.anthropic.com/red",
-            "image": "https://red.anthropic.com/anthropic-serve/favicon.ico",
-            "errorMessage": null,
-            "errorAt": null,
-            "ownerUserId": null
-          }
-        ],
-        "test": {
-          "code": 0
-        }
-      },
-      "/anthropic/research": {
-        "path": "/research",
-        "name": "Research",
-        "url": "www.anthropic.com/research",
-        "maintainers": [
-          "ttttmr"
-        ],
-        "example": "/anthropic/research",
-        "parameters": {},
-        "categories": [
-          "programming",
-          "popular"
-        ],
-        "radar": [
-          {
-            "source": [
-              "www.anthropic.com/research",
-              "www.anthropic.com"
-            ]
-          }
-        ],
-        "location": "research.ts",
-        "addedAt": "2025-06-25T14:00:11.000Z",
-        "heat": 3136,
-        "topFeeds": [
-          {
-            "type": "feed",
-            "id": "160743780570397696",
-            "url": "rsshub://anthropic/research",
-            "title": "Anthropic Research",
-            "description": "Latest research from Anthropic - Powered by RSSHub",
-            "siteUrl": "https://www.anthropic.com/research",
-            "image": null,
-            "errorMessage": null,
-            "errorAt": null,
-            "ownerUserId": null
-          }
-        ],
-        "test": {
-          "code": 0
-        }
-      }
-    }
-  },
   "anytxt": {
     "name": "Anytxt Searcher",
     "url": "anytxt.net",
@@ -188801,6 +188625,183 @@
             }
           }
         },
+        "test": {
+          "code": 0
+        }
+      }
+    }
+  },
+  "anthropic": {
+    "name": "Anthropic",
+    "url": "anthropic.com",
+    "categories": [
+      "programming",
+      "popular"
+    ],
+    "heat": 5628,
+    "routes": {
+      "/anthropic/engineering": {
+        "path": "/engineering",
+        "name": "Engineering",
+        "url": "www.anthropic.com/engineering",
+        "maintainers": [
+          "TonyRL"
+        ],
+        "example": "/anthropic/engineering",
+        "parameters": {},
+        "categories": [
+          "programming"
+        ],
+        "radar": [
+          {
+            "source": [
+              "www.anthropic.com/engineering",
+              "www.anthropic.com"
+            ]
+          }
+        ],
+        "location": "engineering.ts",
+        "addedAt": "2025-05-09T14:18:34.000Z",
+        "heat": 1082,
+        "topFeeds": [
+          {
+            "type": "feed",
+            "id": "145342595547962368",
+            "url": "rsshub://anthropic/engineering",
+            "title": "Anthropic Engineering",
+            "description": "Latest engineering posts from Anthropic - Powered by RSSHub",
+            "siteUrl": "https://www.anthropic.com/engineering",
+            "image": "https://www.anthropic.com/images/icons/apple-touch-icon.png",
+            "errorMessage": null,
+            "errorAt": null,
+            "ownerUserId": null
+          }
+        ],
+        "test": {
+          "code": 0
+        }
+      },
+      "/anthropic/news": {
+        "path": "/news",
+        "name": "News",
+        "url": "www.anthropic.com/news",
+        "maintainers": [
+          "etShaw-zh",
+          "goestav"
+        ],
+        "example": "/anthropic/news",
+        "parameters": {},
+        "categories": [
+          "programming",
+          "popular"
+        ],
+        "radar": [
+          {
+            "source": [
+              "www.anthropic.com/news",
+              "www.anthropic.com"
+            ]
+          }
+        ],
+        "location": "news.ts",
+        "addedAt": "2024-12-22T16:23:43.000Z",
+        "heat": 1391,
+        "topFeeds": [
+          {
+            "type": "feed",
+            "id": "93717878664708096",
+            "url": "rsshub://anthropic/news",
+            "title": "Anthropic News",
+            "description": "Latest news from Anthropic - Powered by RSSHub",
+            "siteUrl": "https://www.anthropic.com/news",
+            "image": null,
+            "errorMessage": null,
+            "errorAt": null,
+            "ownerUserId": null
+          }
+        ],
+        "test": {
+          "code": 0
+        }
+      },
+      "/anthropic/red": {
+        "path": "/red",
+        "name": "Frontier Red Team",
+        "url": "www.anthropic.com/research/team/frontier-red-team",
+        "maintainers": [
+          "shoeper"
+        ],
+        "example": "/anthropic/red",
+        "categories": [
+          "programming"
+        ],
+        "radar": [
+          {
+            "source": [
+              "www.anthropic.com/research/team/frontier-red-team",
+              "red.anthropic.com"
+            ]
+          }
+        ],
+        "location": "red.ts",
+        "addedAt": "2026-01-03T14:14:53.000Z",
+        "heat": 19,
+        "topFeeds": [
+          {
+            "type": "feed",
+            "id": "230531103133701120",
+            "url": "rsshub://anthropic/red",
+            "title": "Anthropic Frontier Red Team",
+            "description": "Anthropic Frontier Red Team - Powered by RSSHub",
+            "siteUrl": "https://red.anthropic.com/red",
+            "image": "https://red.anthropic.com/anthropic-serve/favicon.ico",
+            "errorMessage": null,
+            "errorAt": null,
+            "ownerUserId": null
+          }
+        ],
+        "test": {
+          "code": 0
+        }
+      },
+      "/anthropic/research": {
+        "path": "/research",
+        "name": "Research",
+        "url": "www.anthropic.com/research",
+        "maintainers": [
+          "ttttmr"
+        ],
+        "example": "/anthropic/research",
+        "parameters": {},
+        "categories": [
+          "programming",
+          "popular"
+        ],
+        "radar": [
+          {
+            "source": [
+              "www.anthropic.com/research",
+              "www.anthropic.com"
+            ]
+          }
+        ],
+        "location": "research.ts",
+        "addedAt": "2025-06-25T14:00:11.000Z",
+        "heat": 3136,
+        "topFeeds": [
+          {
+            "type": "feed",
+            "id": "160743780570397696",
+            "url": "rsshub://anthropic/research",
+            "title": "Anthropic Research",
+            "description": "Latest research from Anthropic - Powered by RSSHub",
+            "siteUrl": "https://www.anthropic.com/research",
+            "image": null,
+            "errorMessage": null,
+            "errorAt": null,
+            "ownerUserId": null
+          }
+        ],
         "test": {
           "code": 0
         }
