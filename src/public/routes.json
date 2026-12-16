@@ -238109,7 +238109,7 @@
             "target": "/all/topic-daily"
           }
         ],
-        "location": "all.tsx",
+        "location": "all.ts",
         "addedAt": "2020-08-24T11:41:20.000Z",
         "heat": 784,
         "topFeeds": [
