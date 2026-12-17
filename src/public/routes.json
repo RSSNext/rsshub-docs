@@ -101225,7 +101225,10 @@
     "heat": 576,
     "routes": {
       "/idaily/:language?": {
-        "path": "/:language?",
+        "path": [
+          "/:language?",
+          "/today/:language?"
+        ],
         "name": "每日环球视野",
         "maintainers": [
           "zphw",
