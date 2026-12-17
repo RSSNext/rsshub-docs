@@ -139835,6 +139835,50 @@
       }
     }
   },
+  "pitchfork": {
+    "name": "Pitchfork",
+    "url": "pitchfork.com",
+    "categories": [
+      "new-media"
+    ],
+    "heat": 0,
+    "routes": {
+      "/pitchfork/": {
+        "path": "/",
+        "name": "Latest",
+        "url": "pitchfork.com",
+        "maintainers": [
+          "ashi-koki"
+        ],
+        "example": "/pitchfork",
+        "parameters": {},
+        "description": "The latest Pitchfork articles, including news, album reviews, features, and lists, with the full article text and images.",
+        "categories": [
+          "new-media"
+        ],
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "pitchfork.com"
+            ],
+            "target": "/"
+          }
+        ],
+        "location": "index.ts",
+        "addedAt": "2026-12-17T11:59:59.000Z",
+        "heat": 0,
+        "topFeeds": []
+      }
+    }
+  },
   "pixelstech": {
     "name": "PixelsTech",
     "url": "pixelstech.net",
