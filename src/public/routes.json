@@ -34314,166 +34314,6 @@
       }
     }
   },
-  "landiannews": {
-    "name": "蓝点网",
-    "url": "landiannews.com",
-    "description": "",
-    "categories": [
-      "new-media"
-    ],
-    "heat": 6,
-    "routes": {
-      "/landiannews/category/:slug": {
-        "path": "/category/:slug",
-        "name": "分类",
-        "url": "www.landiannews.com",
-        "maintainers": [
-          "cscnk52"
-        ],
-        "example": "/landiannews/category/sells",
-        "parameters": {
-          "slug": "分类名称"
-        },
-        "categories": [
-          "new-media"
-        ],
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": false,
-          "supportRadar": true,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "source": [
-              "www.landiannews.com/:slug"
-            ],
-            "target": "/category/:slug"
-          },
-          {
-            "source": [
-              "www.landian.news/:slug"
-            ],
-            "target": "/category/:slug"
-          }
-        ],
-        "view": 0,
-        "location": "category.ts",
-        "addedAt": "2025-02-10T15:56:02.000Z",
-        "heat": 6,
-        "topFeeds": [
-          {
-            "type": "feed",
-            "id": "114833612717202432",
-            "url": "rsshub://landiannews/category/ai",
-            "title": "人工智能 - 蓝点网",
-            "description": "给你感兴趣的内容! - Powered by RSSHub",
-            "siteUrl": "https://www.landiannews.com/ai",
-            "image": null,
-            "errorMessage": null,
-            "errorAt": null,
-            "ownerUserId": null
-          }
-        ],
-        "test": {
-          "code": 0
-        }
-      },
-      "/landiannews/": {
-        "path": "/",
-        "name": "首页",
-        "url": "www.landiannews.com",
-        "maintainers": [
-          "nczitzk",
-          "cscnk52"
-        ],
-        "example": "/landiannews",
-        "categories": [
-          "new-media"
-        ],
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": false,
-          "supportRadar": true,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "source": [
-              "www.landiannews.com"
-            ],
-            "target": "/"
-          },
-          {
-            "source": [
-              "www.landian.news"
-            ],
-            "target": "/"
-          }
-        ],
-        "view": 0,
-        "location": "index.ts",
-        "addedAt": "2025-01-25T17:02:24.000Z",
-        "heat": 0,
-        "topFeeds": [],
-        "test": {
-          "code": 0
-        }
-      },
-      "/landiannews/tag/:slug": {
-        "path": "/tag/:slug",
-        "name": "标签",
-        "url": "www.landiannews.com",
-        "maintainers": [
-          "cscnk52"
-        ],
-        "example": "/landiannews/tag/linux-kernel",
-        "parameters": {
-          "slug": "标签名称"
-        },
-        "categories": [
-          "new-media"
-        ],
-        "features": {
-          "requireConfig": false,
-          "requirePuppeteer": false,
-          "antiCrawler": false,
-          "supportRadar": true,
-          "supportBT": false,
-          "supportPodcast": false,
-          "supportScihub": false
-        },
-        "radar": [
-          {
-            "source": [
-              "www.landiannews.com/archives/tag/:slug"
-            ],
-            "target": "/tag/:slug"
-          },
-          {
-            "source": [
-              "www.landian.news/archives/tag/:slug"
-            ],
-            "target": "/tag/:slug"
-          }
-        ],
-        "view": 0,
-        "location": "tag.ts",
-        "addedAt": "2025-02-10T15:56:02.000Z",
-        "heat": 0,
-        "topFeeds": [],
-        "test": {
-          "code": 0
-        }
-      }
-    }
-  },
   "mangadex": {
     "name": "MangaDex",
     "url": "mangadex.org",
@@ -220003,6 +219843,166 @@
         "radar": [],
         "location": "search.ts",
         "addedAt": "2026-05-25T02:25:39.000Z",
+        "heat": 0,
+        "topFeeds": [],
+        "test": {
+          "code": 0
+        }
+      }
+    }
+  },
+  "landiannews": {
+    "name": "蓝点网",
+    "url": "landiannews.com",
+    "description": "",
+    "categories": [
+      "new-media"
+    ],
+    "heat": 6,
+    "routes": {
+      "/landiannews/category/:slug": {
+        "path": "/category/:slug",
+        "name": "分类",
+        "url": "www.landiannews.com",
+        "maintainers": [
+          "cscnk52"
+        ],
+        "example": "/landiannews/category/sells",
+        "parameters": {
+          "slug": "分类名称"
+        },
+        "categories": [
+          "new-media"
+        ],
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportRadar": true,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "www.landiannews.com/:slug"
+            ],
+            "target": "/category/:slug"
+          },
+          {
+            "source": [
+              "www.landian.news/:slug"
+            ],
+            "target": "/category/:slug"
+          }
+        ],
+        "view": 0,
+        "location": "category.ts",
+        "addedAt": "2025-02-10T15:56:02.000Z",
+        "heat": 6,
+        "topFeeds": [
+          {
+            "type": "feed",
+            "id": "114833612717202432",
+            "url": "rsshub://landiannews/category/ai",
+            "title": "人工智能 - 蓝点网",
+            "description": "给你感兴趣的内容! - Powered by RSSHub",
+            "siteUrl": "https://www.landiannews.com/ai",
+            "image": null,
+            "errorMessage": null,
+            "errorAt": null,
+            "ownerUserId": null
+          }
+        ],
+        "test": {
+          "code": 0
+        }
+      },
+      "/landiannews/": {
+        "path": "/",
+        "name": "首页",
+        "url": "www.landiannews.com",
+        "maintainers": [
+          "nczitzk",
+          "cscnk52"
+        ],
+        "example": "/landiannews",
+        "categories": [
+          "new-media"
+        ],
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportRadar": true,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "www.landiannews.com"
+            ],
+            "target": "/"
+          },
+          {
+            "source": [
+              "www.landian.news"
+            ],
+            "target": "/"
+          }
+        ],
+        "view": 0,
+        "location": "index.ts",
+        "addedAt": "2025-01-25T17:02:24.000Z",
+        "heat": 0,
+        "topFeeds": [],
+        "test": {
+          "code": 0
+        }
+      },
+      "/landiannews/tag/:slug": {
+        "path": "/tag/:slug",
+        "name": "标签",
+        "url": "www.landiannews.com",
+        "maintainers": [
+          "cscnk52"
+        ],
+        "example": "/landiannews/tag/linux-kernel",
+        "parameters": {
+          "slug": "标签名称"
+        },
+        "categories": [
+          "new-media"
+        ],
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportRadar": true,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "www.landiannews.com/archives/tag/:slug"
+            ],
+            "target": "/tag/:slug"
+          },
+          {
+            "source": [
+              "www.landian.news/archives/tag/:slug"
+            ],
+            "target": "/tag/:slug"
+          }
+        ],
+        "view": 0,
+        "location": "tag.ts",
+        "addedAt": "2025-02-10T15:56:02.000Z",
         "heat": 0,
         "topFeeds": [],
         "test": {
