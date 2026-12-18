@@ -14,7 +14,7 @@
     "@types/node": "26.6.12",
     "cspell": "10.7.0",
     "hono": "5.0.2",
-    "markdown-it": "15.0.3",
+    "markdown-it": "15.1.0",
     "markdown-it-container": "4.0.0",
     "oxfmt": "0.82.0",
     "pinyin-pro": "3.29.5",
