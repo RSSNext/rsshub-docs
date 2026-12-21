@@ -29447,6 +29447,45 @@
       }
     }
   },
+  "bjqtm": {
+    "name": "Baoji Bronze Ware Museum",
+    "url": "www.bjqtm.com",
+    "zh": {
+      "name": "宝鸡青铜器博物院"
+    },
+    "categories": [
+      "travel"
+    ],
+    "heat": 0,
+    "routes": {
+      "/bjqtm/exhibition/:type": {
+        "path": "/exhibition/:type",
+        "name": "陈列展览",
+        "maintainers": [
+          "magazian"
+        ],
+        "example": "/bjqtm/exhibition/lszl",
+        "parameters": {
+          "type": "Exhibition type, supported values: jbcl（基本陈列）、ztzl（专题展览）、lszl（临时展览）、jlwz（交流外展）、szzt（数字展厅）、wszt（网上展厅）."
+        },
+        "categories": [
+          "travel"
+        ],
+        "radar": [
+          {
+            "source": [
+              "www.bjqtm.com/category/clzl/:type"
+            ],
+            "target": "/exhibition/:type"
+          }
+        ],
+        "location": "exhibition.tsx",
+        "addedAt": "2026-12-21T16:37:53.000Z",
+        "heat": 0,
+        "topFeeds": []
+      }
+    }
+  },
   "bjsk": {
     "name": "北京社科网",
     "url": "www.bjsk.org.cn",
