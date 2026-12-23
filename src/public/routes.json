@@ -139157,7 +139157,7 @@
   },
   "matters": {
     "name": "Matters",
-    "url": "matters.town",
+    "url": "matters.icu",
     "categories": [
       "new-media"
     ],
@@ -139180,7 +139180,7 @@
         "radar": [
           {
             "source": [
-              "matters.town/:uid"
+              "matters.icu/:uid"
             ],
             "target": "/author/:uid"
           }
@@ -139238,7 +139238,7 @@
         "radar": [
           {
             "source": [
-              "matters.town"
+              "matters.icu"
             ]
           }
         ],
@@ -139292,7 +139292,7 @@
         "radar": [
           {
             "source": [
-              "matters.town/tags/:tid"
+              "matters.icu/tags/:tid"
             ]
           }
         ],
