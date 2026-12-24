@@ -104283,7 +104283,7 @@
         ],
         "example": "/hotukdeals/hot",
         "parameters": {
-          "type": "should be one of highlights, hot, new, discussed"
+          "type": "should be one of highlights, hot, new"
         },
         "categories": [
           "shopping"
