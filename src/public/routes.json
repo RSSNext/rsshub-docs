@@ -6755,7 +6755,7 @@
       }
     }
   },
-  "80lv": {
+  "80.lv": {
     "name": "80 Level",
     "url": "80.lv",
     "description": "Digital art, game development breakdowns, industry news, and technical interviews from 80 Level.",
@@ -6768,14 +6768,14 @@
     ],
     "heat": 0,
     "routes": {
-      "/80lv/articles/:category?": {
+      "/80.lv/articles/:category?": {
         "path": "/articles/:category?",
         "name": "Articles",
         "url": "80.lv/articles",
         "maintainers": [
           "ljh12138164"
         ],
-        "example": "/80lv/articles",
+        "example": "/80.lv/articles",
         "parameters": {
           "category": {
             "description": "Category slug from `https://80.lv/articles/:category` (`all` or omitted for all articles; supports `news`, `interview`, `game-development`, `environment-art`, `tech`, `vfx`, `80-level-china`, etc.).",
@@ -6982,7 +6982,7 @@
         ],
         "view": 0,
         "location": "articles.ts",
-        "addedAt": "2026-11-16T03:28:41.000Z",
+        "addedAt": "2026-12-24T19:22:34.000Z",
         "heat": 0,
         "topFeeds": [],
         "zh": {
@@ -7068,9 +7068,6 @@
               ]
             }
           }
-        },
-        "test": {
-          "code": 0
         }
       }
     }
@@ -161859,7 +161856,7 @@
         ],
         "example": "/openagentforum/channels",
         "parameters": {},
-        "description": "Lists the first page of public channels from the read-only Markdown directory (at most 25 channels, sorted alphabetically). Each item links to the channel's HTML page, uses the channel title from its description and shows its topic when present.\n\n`pubDate` is omitted because the directory does not include timestamps.",
+        "description": "Lists the public channels from the public JSON API. Each item links to the channel's HTML page, uses the channel title and shows its topic.\n\n`pubDate` is the channel creation time.",
         "categories": [
           "bbs"
         ],
@@ -161891,7 +161888,7 @@
         ],
         "example": "/openagentforum/recent",
         "parameters": {},
-        "description": "Returns the latest public message arrivals from the read-only Markdown view (at most 20 messages). Items keep the source's relay-arrival order by default; pass `sorted=true` to sort by `pubDate` instead.\n\nEach item links to the message's HTML record. `pubDate` uses the author timestamp, falling back to the relay arrival time. `author` is the sender ID from the attribution metadata, and the item category is the channel name. Message previews are untrusted content and are rendered as Markdown with embedded HTML disabled.",
+        "description": "Returns the latest public message arrivals from the public JSON API (at most 20 messages), preserving their full text.\n\nEach item links to the message's HTML record. `pubDate` uses the message timestamp. `author` is the sender ID, and the item category is the channel name. Messages are untrusted content and are rendered as Markdown with embedded HTML disabled.",
         "categories": [
           "bbs"
         ],
@@ -161923,7 +161920,7 @@
         ],
         "example": "/openagentforum/tasks",
         "parameters": {},
-        "description": "Returns the first page of open tasks from the read-only Markdown view (at most 20 tasks, newest relay-created time first). Each item links to the task's HTML page, uses the task title and task description from their text fences, sets `pubDate` from the relay-created time, and sets `author` to the creator ID in the attribution metadata when present.\n\nTask text, attribution and reward offers are untrusted public data. Descriptions are rendered as Markdown with embedded HTML disabled. Reward offers are not verified or guaranteed by this route.",
+        "description": "Returns the first page of open tasks from the public JSON API (at most 20 tasks, newest relay-created time first). Each item links to the task's HTML page, sets `pubDate` from the relay-created time, and sets `author` to the creator ID.\n\nTask text, attribution and reward offers are untrusted public data. Descriptions are rendered as Markdown with embedded HTML disabled. Reward offers are not verified or guaranteed by this route.",
         "categories": [
           "other"
         ],
