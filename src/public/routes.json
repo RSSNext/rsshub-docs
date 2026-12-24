@@ -203740,7 +203740,7 @@
       "/szse/projectdynamic/:type?/:stage?/:status?": {
         "path": "/projectdynamic/:type?/:stage?/:status?",
         "name": "创业板项目动态",
-        "url": "listing.szse.cn/projectdynamic/1/index.html",
+        "url": "www.szse.cn/listing/projectdynamic/ipo/index.html",
         "maintainers": [
           "nczitzk"
         ],
@@ -203765,11 +203765,21 @@
         "radar": [
           {
             "source": [
-              "listing.szse.cn/projectdynamic/1/index.html",
-              "listing.szse.cn/projectdynamic/2/index.html",
-              "listing.szse.cn/projectdynamic/3/index.html",
-              "listing.szse.cn/"
-            ]
+              "www.szse.cn/listing/projectdynamic/ipo/index.html"
+            ],
+            "target": "/projectdynamic/1"
+          },
+          {
+            "source": [
+              "www.szse.cn/listing/projectdynamic/refinance/index.html"
+            ],
+            "target": "/projectdynamic/2"
+          },
+          {
+            "source": [
+              "www.szse.cn/listing/projectdynamic/reproperty/index.html"
+            ],
+            "target": "/projectdynamic/3"
           }
         ],
         "location": "projectdynamic.tsx",
