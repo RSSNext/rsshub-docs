@@ -9,7 +9,7 @@
     "spell": "cspell --no-progress ."
   },
   "devDependencies": {
-    "@intlify/unplugin-vue-i18n": "11.2.9",
+    "@intlify/unplugin-vue-i18n": "11.2.10",
     "@types/json-schema": "7.0.15",
     "@types/node": "26.6.12",
     "cspell": "10.7.0",
