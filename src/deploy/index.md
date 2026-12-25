@@ -733,6 +733,14 @@ Run RSSHub from just $1/month. Includes automatic updates and $5 free starting c
 
 To deploy the [docker-compose.yml](https://github.com/DIYgod/RSSHub/blob/master/docker-compose.yml) above as it is, run `pethost deploy` in its folder with the [Pethost CLI](https://pethost.dev/docs/cli/). See the [Pethost guide](https://pethost.dev/blog/self-host-rsshub/) for configuration and updates.
 
+## Deploy to Weeny Cloud
+
+Run RSSHub and Redis on your own VM behind private HTTPS. The template supports routes that do not require a browser.
+
+[![Deploy on Weeny Cloud](/img/deploy-on-weeny-cloud.svg)](https://weeny.cloud/deploy/rsshub)
+
+See the [Weeny Cloud deployment guide](https://weeny.cloud/recipes/rsshub) for setup and updates.
+
 ## Play with Docker
 
 If you would like to test routes or avoid IP limits, etc., you may build your own RSSHub for free by clicking the button below.
