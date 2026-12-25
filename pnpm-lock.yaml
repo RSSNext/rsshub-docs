@@ -179,8 +179,8 @@ importers:
         specifier: 10.7.0
         version: 10.7.0
       hono:
-        specifier: 5.0.3
-        version: 5.0.3
+        specifier: 5.0.4
+        version: 5.0.4
       markdown-it:
         specifier: 15.2.0
         version: 15.2.0
@@ -1451,8 +1451,8 @@ packages:
   hast-util-whitespace@3.0.0:
     resolution: {integrity: sha512-88JUN06ipLwsnv+dVn+OIYOvAuvBMy/Qoi6O7mQHxdPXpjy+Cd6xRkWwux7DKO+4sYILtLBRIKgsdpS2gQc7qw==}
 
-  hono@5.0.3:
-    resolution: {integrity: sha512-2xMH6gh8+aX9cAOtx+IflNZIwEHP5tvs7ENACWW07kyAIAdSqKl3XkfcTvZLfIgmAuPvhOSVcCW6toMOMpHANw==}
+  hono@5.0.4:
+    resolution: {integrity: sha512-W/f29eDpgufXaNC7fciTRv5kWzK8clsJ5a6iK2qqqFA/z+t+Px7XkzV57TTwwOPLZEi2eCzYBEePyJ/vHQQ4nQ==}
     engines: {node: '>=22.12.0'}
 
   hookable@5.5.3:
@@ -2896,7 +2896,7 @@ snapshots:
     dependencies:
       '@types/hast': 3.0.5
 
-  hono@5.0.3: {}
+  hono@5.0.4: {}
 
   hookable@5.5.3: {}
 
