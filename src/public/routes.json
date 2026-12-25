@@ -156569,6 +156569,40 @@
       }
     }
   },
+  "nmefc": {
+    "name": "国家海洋环境预报中心",
+    "url": "nmefc.cn",
+    "categories": [
+      "forecast"
+    ],
+    "heat": 0,
+    "routes": {
+      "/nmefc/climate-watch": {
+        "path": "/climate-watch",
+        "name": "气候监测",
+        "url": "www.nmefc.cn/climateWatch",
+        "maintainers": [
+          "pseudoyu"
+        ],
+        "example": "/nmefc/climate-watch",
+        "categories": [
+          "forecast"
+        ],
+        "radar": [
+          {
+            "source": [
+              "www.nmefc.cn/climateWatch"
+            ],
+            "target": "/climate-watch"
+          }
+        ],
+        "location": "climate-watch.ts",
+        "addedAt": "2026-12-25T06:07:21.000Z",
+        "heat": 0,
+        "topFeeds": []
+      }
+    }
+  },
   "nmtv": {
     "name": "内蒙古广播电视台",
     "url": "nmtv.cn",
