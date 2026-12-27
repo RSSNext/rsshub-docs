@@ -64513,7 +64513,7 @@
           "mode": "Listing mode: `0` for 意見募集案件 (default), `1` for 結果公示案件, `2` for 過去案件.",
           "routeParams": "Optional search parameters as a URL query string: `husho` (府省/所管省庁 code), `bunya` (分野/カテゴリー code), `keyword` (キーワード), and `keywordOr` (`0` for AND [default], `1` for OR). Codes can be found in the search dropdowns on the list page."
         },
-        "description": "Filter via the upstream search form using `routeParams`:\n\n- Example: `/e-gov/public-comment/0/husho=0000000570` (出入国在留管理庁)\n- Example: `/e-gov/public-comment/0/keyword=空港` (keyword search across all ministries)\n- Example: `/e-gov/public-comment/1` (結果公示案件)\n- Example: `/e-gov/public-comment/0/husho=0000000016&bunya=0000000001` (総務省 & IT社会化推進)",
+        "description": "Filter via the upstream search form using `routeParams`:\n\n- Example: `/e-gov/public-comment/0/husho=0000000570` (出入国在留管理庁)\n- Example: `/e-gov/public-comment/0/keyword=空港` (keyword search across all ministries)\n- Example: `/e-gov/public-comment/1` (結果公示案件)\n- Example: `/e-gov/public-comment/0/husho=0000000016&bunya=0000000001` (総務省 & IT 社会化推進)",
         "categories": [
           "government"
         ],
@@ -228186,6 +228186,39 @@
         "test": {
           "code": 0
         }
+      }
+    }
+  },
+  "wmolc": {
+    "name": "WMO Lead Centre for Long-Range Forecast Multi-Model Ensemble",
+    "url": "www.wmolc.org",
+    "categories": [
+      "forecast"
+    ],
+    "heat": 0,
+    "routes": {
+      "/wmolc/gscu": {
+        "path": "/gscu",
+        "name": "Global Seasonal Climate Update",
+        "maintainers": [
+          "zishuQ"
+        ],
+        "example": "/wmolc/gscu",
+        "categories": [
+          "forecast"
+        ],
+        "radar": [
+          {
+            "source": [
+              "www.wmolc.org/gscuBoard/list"
+            ],
+            "target": "/gscu"
+          }
+        ],
+        "location": "gscu.ts",
+        "addedAt": "2026-12-27T09:14:10.000Z",
+        "heat": 0,
+        "topFeeds": []
       }
     }
   },
