@@ -145970,6 +145970,82 @@
       }
     }
   },
+  "moj": {
+    "name": "Ministry of Justice 法務省",
+    "url": "www.moj.go.jp",
+    "categories": [
+      "government"
+    ],
+    "heat": 0,
+    "routes": {
+      "/moj/isa/news/:category?": {
+        "path": "/isa/news/:category?",
+        "name": "出入国在留管理庁 更新情報",
+        "url": "www.moj.go.jp/isa/publications/newslist/index.html",
+        "maintainers": [
+          "Misaka13514"
+        ],
+        "example": "/moj/isa/news",
+        "parameters": {
+          "category": {
+            "description": "Category",
+            "default": "all",
+            "options": [
+              {
+                "value": "all",
+                "label": "更新情報（すべて）"
+              },
+              {
+                "value": "procedures",
+                "label": "制度・手続案内"
+              },
+              {
+                "value": "support",
+                "label": "在留支援"
+              },
+              {
+                "value": "press",
+                "label": "報道・公表資料"
+              },
+              {
+                "value": "supply",
+                "label": "調達・採用情報"
+              },
+              {
+                "value": "other",
+                "label": "その他"
+              }
+            ]
+          }
+        },
+        "categories": [
+          "government"
+        ],
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "www.moj.go.jp/isa/publications/newslist/index.html",
+              "www.moj.go.jp/isa/publications/newslist/",
+              "www.moj.go.jp/isa/"
+            ],
+            "target": "/isa/news"
+          }
+        ],
+        "location": "isa/news.ts",
+        "addedAt": "2026-12-27T09:14:34.000Z",
+        "heat": 0,
+        "topFeeds": []
+      }
+    }
+  },
   "monotype": {
     "name": "Monotype",
     "url": "www.monotype.com",
