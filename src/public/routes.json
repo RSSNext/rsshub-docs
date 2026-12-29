@@ -48803,6 +48803,120 @@
       }
     }
   },
+  "costco": {
+    "name": "Costco",
+    "url": "costco.com",
+    "zh": {
+      "name": "开市客"
+    },
+    "categories": [
+      "shopping"
+    ],
+    "heat": 0,
+    "routes": {
+      "/costco/cn/exhibition/:status?": {
+        "path": "/cn/exhibition/:status?",
+        "name": "商品特展",
+        "url": "www.costco.com.cn/#/product/exhibition",
+        "maintainers": [
+          "TonyRL"
+        ],
+        "example": "/costco/cn/exhibition",
+        "parameters": {
+          "status": {
+            "description": "活动状态",
+            "options": [
+              {
+                "value": "ing",
+                "label": "活动中"
+              },
+              {
+                "value": "notStarted",
+                "label": "即将开始"
+              }
+            ],
+            "default": "ing"
+          }
+        },
+        "categories": [
+          "shopping"
+        ],
+        "radar": [
+          {
+            "source": [
+              "www.costco.com.cn/"
+            ]
+          }
+        ],
+        "location": "exhibition.ts",
+        "addedAt": "2026-12-29T18:41:21.000Z",
+        "heat": 0,
+        "topFeeds": []
+      },
+      "/costco/cn/promotion/:status?": {
+        "path": "/cn/promotion/:status?",
+        "name": "优惠商品",
+        "url": "www.costco.com.cn/#/product/promotion",
+        "maintainers": [
+          "TonyRL"
+        ],
+        "example": "/costco/cn/promotion",
+        "parameters": {
+          "status": {
+            "description": "优惠状态",
+            "options": [
+              {
+                "value": "ing",
+                "label": "活动中"
+              },
+              {
+                "value": "notStarted",
+                "label": "即将开始"
+              }
+            ],
+            "default": "ing"
+          }
+        },
+        "categories": [
+          "shopping"
+        ],
+        "radar": [
+          {
+            "source": [
+              "www.costco.com.cn/"
+            ]
+          }
+        ],
+        "location": "promotion.ts",
+        "addedAt": "2026-12-29T18:41:21.000Z",
+        "heat": 0,
+        "topFeeds": []
+      },
+      "/costco/cn/story": {
+        "path": "/cn/story",
+        "name": "品牌故事",
+        "url": "www.costco.com.cn/#/company/story/list",
+        "maintainers": [
+          "TonyRL"
+        ],
+        "example": "/costco/cn/story",
+        "categories": [
+          "shopping"
+        ],
+        "radar": [
+          {
+            "source": [
+              "www.costco.com.cn/"
+            ]
+          }
+        ],
+        "location": "story.ts",
+        "addedAt": "2026-12-29T18:41:21.000Z",
+        "heat": 0,
+        "topFeeds": []
+      }
+    }
+  },
   "counter-strike": {
     "name": "Counter Strike",
     "url": "counter-strike.net",
