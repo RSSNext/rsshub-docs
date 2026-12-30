@@ -76813,6 +76813,75 @@
       }
     }
   },
+  "fxbwg": {
+    "name": "Shanghai Fengxian District Museum",
+    "url": "www.fxbwg.cn",
+    "zh": {
+      "name": "奉贤博物馆"
+    },
+    "categories": [
+      "travel"
+    ],
+    "heat": 0,
+    "routes": {
+      "/fxbwg/zl/:type": {
+        "path": "/zl/:type",
+        "name": "陈列展览",
+        "maintainers": [
+          "magazian"
+        ],
+        "example": "/fxbwg/zl/jptz",
+        "parameters": {
+          "type": "Exhibition type: `jptz` (当前展览) or `zlhg` (展览回顾)"
+        },
+        "categories": [
+          "travel"
+        ],
+        "radar": [
+          {
+            "source": [
+              "www.fxbwg.cn/zl-jptz/"
+            ],
+            "target": "/zl/jptz"
+          },
+          {
+            "source": [
+              "www.fxbwg.cn/zl-zlhg/"
+            ],
+            "target": "/zl/zlhg"
+          }
+        ],
+        "location": "zl.tsx",
+        "addedAt": "2026-12-30T17:39:58.000Z",
+        "heat": 0,
+        "topFeeds": []
+      },
+      "/fxbwg/zx": {
+        "path": "/zx",
+        "name": "新闻公告",
+        "maintainers": [
+          "magazian"
+        ],
+        "example": "/fxbwg/zx",
+        "categories": [
+          "travel"
+        ],
+        "radar": [
+          {
+            "source": [
+              "www.fxbwg.cn/zx/",
+              "www.fxbwg.cn/zx/index.html"
+            ],
+            "target": "/zx"
+          }
+        ],
+        "location": "zx.ts",
+        "addedAt": "2026-12-30T17:39:58.000Z",
+        "heat": 0,
+        "topFeeds": []
+      }
+    }
+  },
   "fxiaoke": {
     "name": "纷享销客 CRM",
     "url": "fxiaoke.com",
