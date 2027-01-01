@@ -183027,6 +183027,41 @@
           "code": 1,
           "message": "AssertionError: expected 503 to be 200 // Object.is equality\n    at /home/runner/work/RSSHub/RSSHub/lib/app.test.ts:248:41\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async file:///home/runner/work/RSSHub/RSSHub/node_modules/.pnpm/vitest@5.1.2_@opentelemetry+api@1.10.0_@types+node@26.6.12_@vitest+coverage-v8@5.1.2_js_6081ebdf898f6bcd1ed5f0749aa51a9f/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:2864:20"
         }
+      },
+      "/sciencedirect/publication/:issn": {
+        "path": "/publication/:issn",
+        "name": "Publication by ISSN",
+        "maintainers": [
+          "skymagician"
+        ],
+        "example": "/sciencedirect/publication/00950696",
+        "parameters": {
+          "issn": "Journal ISSN from the ScienceDirect RSS link, with or without the hyphen."
+        },
+        "description": "Follows the publisher’s RSS selection, including articles available online. The feed retains ScienceDirect authors when Crossref metadata is unavailable. Abstracts are included when available from OpenAlex.",
+        "categories": [
+          "journal"
+        ],
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "rss.sciencedirect.com/publication/science/:issn"
+            ],
+            "target": "/publication/:issn"
+          }
+        ],
+        "location": "publication.ts",
+        "addedAt": "2027-01-01T16:33:13.000Z",
+        "heat": 0,
+        "topFeeds": []
       }
     }
   },
