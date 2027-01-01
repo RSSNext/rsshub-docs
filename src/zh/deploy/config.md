@@ -150,6 +150,8 @@ healthcheck:
 
 `ALLOW_USER_SUPPLY_UNSAFE_DOMAIN`: 允许用户为路由提供域名作为参数。建议公共实例不要调整此选项，开启后可能会导致 [服务端请求伪造（SSRF）](https://owasp.org/www-community/attacks/Server_Side_Request_Forgery)
 
+`ALLOW_USER_SUPPLY_PUBLIC_DOMAIN`: 与 `ALLOW_USER_SUPPLY_UNSAFE_DOMAIN` 一样允许任意域名，但 RSSHub 的每个请求都会拒绝私有地址和其他非公网地址，包括重定向之后和经过代理的请求。默认为 `false`，两者同时设置时以此项为准。远程浏览器、代理、缓存、追踪、`REMOTE_CONFIG`、`OPENAI_API_ENDPOINT` 和 `TWITTER_THIRD_PARTY_API` 仍可使用私有地址，为路由配置的其他实例（例如 `MINIFLUX_INSTANCE`）则不行。使用代理时，RSSHub 所在的服务器也需要能解析目标域名。浏览器打开的页面自身发出的请求不受此限制，请另行限制浏览器的网络访问。
+
 ## 其他应用配置
 
 `DISALLOW_ROBOT`: 阻止搜索引擎收录，默认开启，设置 false 或 0 关闭

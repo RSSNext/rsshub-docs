@@ -150,6 +150,8 @@ Configs in this sections are in beta stage, and **are turn off by default**. Ple
 
 `ALLOW_USER_SUPPLY_UNSAFE_DOMAIN`: allow users to provide a domain as a parameter to routes that are not in their allow list, respectively. Public instances are suggested to leave this value default, as it may lead to [Server-Side Request Forgery (SSRF)](https://owasp.org/www-community/attacks/Server_Side_Request_Forgery)
 
+`ALLOW_USER_SUPPLY_PUBLIC_DOMAIN`: allow any domain like `ALLOW_USER_SUPPLY_UNSAFE_DOMAIN`, but refuse private and other non-public addresses for every request, also after redirects and through a proxy. Default to `false`. It wins when both are set. The remote browser, the proxy, the caches, tracing, `REMOTE_CONFIG`, `OPENAI_API_ENDPOINT` and `TWITTER_THIRD_PARTY_API` may still have a private address, other instances that you configure for routes, such as `MINIFLUX_INSTANCE`, may not. With a proxy, host names have to resolve on the RSSHub server as well. Requests of pages opened in the browser are not covered, so limit the network access of the browser itself.
+
 ## Other Application Configurations
 
 `DISALLOW_ROBOT`: prevent indexing by search engine, default to enable, set false or 0 to disable
