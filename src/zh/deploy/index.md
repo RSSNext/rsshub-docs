@@ -731,6 +731,14 @@ Sealos 模板会部署 RSSHub、Redis 缓存、Browserless、Redis 持久化存�
 
 如需直接部署上文的 [docker-compose.yml](https://github.com/DIYgod/RSSHub/blob/master/docker-compose.yml)，可安装 [Pethost CLI](https://pethost.dev/docs/cli/)，在该文件所在目录运行 `pethost deploy`。配置与更新可参见 [Pethost 指南](https://pethost.dev/blog/self-host-rsshub/)。
 
+## 部署到 Weeny Cloud
+
+在自己的虚拟机上通过私有 HTTPS 运行 RSSHub 和 Redis。该模板支持无需浏览器的路由。
+
+[![Deploy on Weeny Cloud](/img/deploy-on-weeny-cloud.svg)](https://weeny.cloud/deploy/rsshub)
+
+如需配置与更新说明，请参见 [Weeny Cloud 部署指南](https://weeny.cloud/recipes/rsshub)。
+
 ## Play with Docker
 
 如果想要测试因为反爬规则导致无法访问的路由，您可以点击下方按钮拉起一套免费，临时，专属于您的 RSSHub
