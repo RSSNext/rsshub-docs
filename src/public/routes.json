@@ -165072,13 +165072,12 @@
         "parameters": {
           "name": "short name for a journal, can be found in URL"
         },
-        "description": "QJE, RFS and ReStud use the publisher’s current issue feed if the issue or article pages are unavailable. Authors for these feeds are matched using Crossref.",
         "categories": [
           "journal"
         ],
         "features": {
           "requireConfig": false,
-          "requirePuppeteer": false,
+          "requirePuppeteer": true,
           "antiCrawler": true,
           "supportBT": false,
           "supportPodcast": false,
@@ -218456,7 +218455,6 @@
         "parameters": {
           "journal": "Journal id, can be found in URL. [Browse journals by title](https://www.journals.uchicago.edu/action/showPublications)"
         },
-        "description": "If the issue page is unavailable, the publisher’s table of contents feed is used. It may include ahead-of-print articles. Author names are matched using Crossref.",
         "categories": [
           "journal"
         ],
