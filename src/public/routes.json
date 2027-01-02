@@ -179128,6 +179128,48 @@
       }
     }
   },
+  "replaio": {
+    "name": "Replaio",
+    "url": "replaio.com",
+    "categories": [
+      "multimedia"
+    ],
+    "heat": 0,
+    "routes": {
+      "/replaio/podcasts/:id": {
+        "path": "/podcasts/:id",
+        "name": "Podcast",
+        "url": "replaio.com/podcasts",
+        "maintainers": [
+          "TonyRL"
+        ],
+        "example": "/replaio/podcasts/global-news-podcast-skexBv",
+        "parameters": {
+          "id": "Podcast ID, the last part of the podcast page URL"
+        },
+        "categories": [
+          "multimedia"
+        ],
+        "features": {
+          "supportPodcast": true
+        },
+        "radar": [
+          {
+            "source": [
+              "replaio.com/podcasts/:id",
+              "replaio.com/:lang/podcasts/:id"
+            ],
+            "target": "/podcasts/:id"
+          }
+        ],
+        "view": 4,
+        "location": "podcast.ts",
+        "addedAt": "2027-01-02T00:45:14.000Z",
+        "heat": 0,
+        "topFeeds": []
+      }
+    }
+  },
   "rescuetime": {
     "name": "RescueTime",
     "url": "www.rescuetime.com",
