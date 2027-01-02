@@ -171397,6 +171397,48 @@
       }
     }
   },
+  "podchaser": {
+    "name": "Podchaser",
+    "url": "www.podchaser.com",
+    "categories": [
+      "multimedia"
+    ],
+    "heat": 0,
+    "routes": {
+      "/podchaser/podcasts/:id": {
+        "path": "/podcasts/:id",
+        "name": "Podcast",
+        "url": "www.podchaser.com/podcasts",
+        "maintainers": [
+          "TonyRL"
+        ],
+        "example": "/podchaser/podcasts/the-daily-243479",
+        "parameters": {
+          "id": "Podcast ID, the last part of the podcast page URL. The number at the end is also sufficient, e.g. `243479`"
+        },
+        "categories": [
+          "multimedia"
+        ],
+        "features": {
+          "supportPodcast": true
+        },
+        "radar": [
+          {
+            "source": [
+              "www.podchaser.com/podcasts/:id",
+              "www.podchaser.com/podcasts/:id/episodes/recent"
+            ],
+            "target": "/podcasts/:id"
+          }
+        ],
+        "view": 4,
+        "location": "podcast.ts",
+        "addedAt": "2027-01-02T00:26:40.000Z",
+        "heat": 0,
+        "topFeeds": []
+      }
+    }
+  },
   "podwise": {
     "name": "Podwise",
     "url": "podwise.ai",
