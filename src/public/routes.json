@@ -181676,6 +181676,51 @@
       }
     }
   },
+  "sagepub": {
+    "name": "Sage Journals",
+    "url": "journals.sagepub.com",
+    "categories": [
+      "journal"
+    ],
+    "heat": 0,
+    "routes": {
+      "/sagepub/current/:journal": {
+        "path": "/current/:journal",
+        "name": "Current Issue",
+        "maintainers": [
+          "skymagician"
+        ],
+        "example": "/sagepub/current/enj",
+        "parameters": {
+          "journal": "Journal code from the Sage journal URL, e.g. enj for The Energy Journal."
+        },
+        "description": "Uses the publisher’s table of contents, which can include online-first articles. Byline data comes from Crossref when available. Truncated previews are omitted.",
+        "categories": [
+          "journal"
+        ],
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "journals.sagepub.com/toc/:journal/current"
+            ],
+            "target": "/current/:journal"
+          }
+        ],
+        "location": "current.ts",
+        "addedAt": "2027-01-02T02:16:18.000Z",
+        "heat": 0,
+        "topFeeds": []
+      }
+    }
+  },
   "sakurazaka46": {
     "name": "櫻坂46",
     "url": "sakurazaka46.com",
